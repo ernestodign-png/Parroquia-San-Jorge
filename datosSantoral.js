@@ -6427,4 +6427,29 @@ Mateo fue colocado en un foso de fuego rodeado de doce ídolos de oro, pero las 
 Fulvio se arrepintió profundamente de su acto y, con un sincero deseo de transformación, fue bautizado voluntariamente por el obispo Platón, adoptando el nuevo nombre de Mateo. Poco después, san Fulvio-Mateo abdicó de su gobierno y se hizo sacerdote.`,
 		}
 	],
+		"11-23": [ 
+		{
+		    name: "San Anfiloquio de Iconio",
+		    title: "El Jerarca Capadocio, Confesor de la Trinidad y Martillo de Herejías",
+		    img:"Img/AnfiloquioIconio.webp",
+
+			desc: `Hoy conmemoramos a san Anfiloquio, obispo de Iconio (la actual Konya, en Turquía).
+
+San Anfiloquio, primo de san Gregorio el Teólogo, nació en el año 340 d.C. en Cesarea de Capadocia, ciudad que vio nacer a algunos de los más grandes Padres de la Iglesia.
+
+Habiéndose formado inicialmente como abogado en Constantinopla, Anfiloquio quedó tan profundamente inspirado por su primo san Gregorio, temeroso de Dios, que renunció al ejercicio del derecho para consagrarse enteramente a la Iglesia. Incorporado al círculo de los jerarcas capadocios, entabló además una estrecha amistad con san Basilio el Grande.
+
+Anfiloquio se retiró al desierto como riguroso asceta durante muchos años, y en el 374 fue consagrado obispo de Iconio por designación de san Basilio.
+
+Dotado escritor y elocuente predicador, san Anfiloquio iluminó a su grey con la luz del Evangelio y condujo a innumerables almas hacia la senda de la salvación. Sus oraciones eran tan fervorosas que el Señor obraba a través de él la curación de aflicciones físicas y espirituales de los fieles.
+
+El obispo Anfiloquio combatió sin tregua contra las herejías del arrianismo y del anomeísmo —las cuales negaban la consustancialidad y divinidad de Cristo—, así como contra la herejía de los pneumatómacos defendida por Macedonio I, patriarca depuesto de Constantinopla, quien negaba la divinidad del Espíritu Santo. San Basilio le dedicó formalmente su célebre tratado teológico Sobre el Espíritu Santo.
+
+En el año 381, san Anfiloquio acompañó a su primo san Gregorio el Teólogo al Primer Concilio de Constantinopla (Segundo Concilio Ecuménico), donde se condenaron de forma dogmática dichas herejías. De la vasta producción escrita del santo solo han llegado hasta nuestros días ocho de sus homilías, entre las cuales destaca la más antigua que se conserva sobre el Encuentro del Señor (la Presentación en el Templo).
+
+Tras el concilio, san Anfiloquio suplicó al emperador Teodosio el Grande que expulsara de Constantinopla a los herejes arrianos. Para ilustrar su reclamo con fuerza irrebatible, saludó con reverencia al emperador pero ignoró deliberadamente la presencia de su hijo y corregente Arcadio. Cuando Teodosio lo reprendió con indignación por faltarle el respeto a su hijo imperial, Anfiloquio le replicó recordándole que el Dios soberano aborrece del mismo modo a quienes deshonran y degradan a Su Hijo Unigénito: los arrianos. Comprendida la lección dogmática, el emperador promulgó de inmediato un decreto prohibiendo las reuniones de los herejes y desterrándolos de las ciudades.
+
+San Anfiloquio regresó a Iconio donde, tras pastorear a su grey con rectitud durante largos años, reposó en paz en el año 394.`,
+		}
+	],
 };
