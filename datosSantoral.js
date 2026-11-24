@@ -6452,4 +6452,30 @@ Tras el concilio, san Anfiloquio suplicó al emperador Teodosio el Grande que ex
 San Anfiloquio regresó a Iconio donde, tras pastorear a su grey con rectitud durante largos años, reposó en paz en el año 394.`,
 		}
 	],
+		"11-24": [ 
+		{
+		    name: "San Pedro de Alejandría",
+		    title: "El Sello de los Mártires, Confesor Ortodoxo y Vencedor del Cisma",
+		    images: [	
+            	        "Img/PedroAlejandría.webp",
+            	        "Img/PedroAlejandría2.webp",
+            	        "Img/PedroAlejandría3.webp",
+            	        "Img/PedroAlejandría4.webp",
+            	        "Img/PedroAlejandría5.webp",
+		    ],
+			desc: `Hoy conmemoramos al Santo Hieromártir Pedro, arzobispo de Alejandría. Conocido como el «sello de los mártires», es considerado el último en padecer bajo las brutales persecuciones desatadas contra los cristianos por el emperador romano Diocleciano.
+
+San Pedro asumió como arzobispo de Alejandría en el año 300. Con el recrudecimiento de las persecuciones de Diocleciano, Pedro fijó cánones penitenciales en Alejandría para la readmisión en el seno de la Iglesia, tras la debida penitencia, de aquellos que habían claudicado en la fe bajo las amenazas de los magistrados paganos. A estas disposiciones se opuso Melecio, obispo de Licópolis, quien las juzgaba excesivamente indulgentes. Esta fractura eclesial pasó a conocerse como el cisma meleciano.
+
+En el año 306, Pedro fue desterrado de la urbe durante las persecuciones. En su ausencia, Melecio usurpó de forma ilegítima la autoridad episcopal en Alejandría y ordenó en el sacerdocio a numerosos partidarios suyos, entre ellos al hereje Arrio, quien negaba la divinidad de Cristo. Fue en ese período cuando el arrianismo comenzó a propagarse con celeridad por todo el Imperio.
+
+Transcurrido un tiempo, Pedro desafió la orden de destierro y regresó a la ciudad para robustecer a su grey. Celebraba los oficios divinos en la clandestinidad, visitaba a los confesores encarcelados y predicaba sin temor la Palabra de Dios. Asimismo, excomulgó formalmente a Arrio debido a su connivencia con los cismáticos melecianos y a su pertinaz negativa a retractarse de sus tesis heréticas tras reiteradas advertencias.
+
+En el año 311, Pedro fue apresado y sentenciado a muerte por las autoridades paganas. Arrio, con la mira puesta en continuar diseminando sus extravíos doctrinales, envió a dos presbíteros a la celda de Pedro para suplicarle que lo readmitiera en la comunión eclesiástica. San Pedro rechazó la solicitud de plano.
+
+El santo reveló entonces a dichos presbíteros una visión mística en la que contempló a Cristo en figura de adolescente, revestido con una túnica blanca desgarrada. Cuando Pedro le preguntó quién había rasgado Su vestidura, Cristo respondió que había sido Arrio —a quien los iconos representan postrado y encogido bajo los pies del Salvador—, ordenándole no readmitirlo jamás en la comunión porque había desgarrado a Su pueblo en la Iglesia.
+
+San Pedro fue decapitado en el año 312. Sus santos sucesores, Alejandro y Atanasio el Grande, lograron la condena definitiva del arrianismo en el Primer Concilio Ecuménico de Nicea en el año 325.`,
+		}
+	],
 };
