@@ -6478,4 +6478,50 @@ El santo reveló entonces a dichos presbíteros una visión mística en la que c
 San Pedro fue decapitado en el año 312. Sus santos sucesores, Alejandro y Atanasio el Grande, lograron la condena definitiva del arrianismo en el Primer Concilio Ecuménico de Nicea en el año 325.`,
 		}
 	],
+		"11-30": [ 
+		{
+		    name: "San Andrés el Santo Apóstol",
+		    title: "El Primer Llamado, Fundador de Bizancio y Mártir en la Cruz Aspada",
+		    images: [	
+            	        "Img/AndrésApóstol.webp",
+            	        "Img/AndrésApóstol2.webp",
+            	        "Img/AndrésApóstol3.webp",
+            	        "Img/AndrésApóstol4.webp",
+            	        "Img/AndrésApóstol5.webp",
+            	        "Img/AndrésApóstol6.webp",
+            	        "Img/AndrésApóstol7.webp",
+            	        "Img/AndrésApóstol8.webp",
+            	        "Img/AndrésApóstol9.webp",
+            	        "Img/AndrésApóstol10.webp",
+            	        "Img/AndrésApóstol11.webp",
+            	        "Img/AndrésApóstol12.webp",
+            	        "Img/AndrésApóstol13.webp",
+            	        "Img/AndrésApóstol14.webp",
+            	        "Img/AndrésApóstol15.webp",
+            	        "Img/AndrésApóstol16.webp",
+            	        "Img/AndrésApóstol17.webp",
+		    ],
+			desc: `Hoy conmemoramos al Santo Apóstol Andrés, el Primer Llamado (Protokletos).
+
+San Andrés era oriundo de la ciudad de Betsaida y trabajaba como pescador junto a su hermano, el apóstol Pedro. Discípulo de san Juan el Precursor y Bautista, Andrés se encontraba junto a él cuando este señaló a Jesús y proclamó: «¡He aquí el Cordero de Dios!» (Juan 1:35-40).
+
+De este modo, Andrés se convirtió en el primer apóstol en seguir a Cristo, y fue quien condujo a su hermano Pedro hacia el Señor, diciéndole: «Hemos hallado al Mesías» (Juan 1:41).
+
+Tras Pentecostés, san Andrés predicó el Evangelio a lo largo de los territorios orientales de Asia Menor, Tracia y Macedonia, siguiendo el curso del río Danubio y las costas del mar Negro, atravesando Crimea y remontando el río Dniéper hasta llegar a las colinas de Kiev.
+
+Al ascender a los montes de Kiev, el santo apóstol profetizó a sus discípulos: «¿Veis estas colinas? Sobre estas colinas resplandecerá la gracia divina de Dios; aquí se alzará una gran ciudad y Dios erigirá multitud de templos». Acto seguido, hizo clavar una gran cruz sobre la cumbre.
+
+Asimismo, fundó la Iglesia en Bizancio (la posterior Constantinopla) y consagró a san Estaquio como su primer obispo.
+
+Inmutable ante los padecimientos que le infligieron los paganos —quienes lo azotaron y apedrearon en reiteradas ocasiones—, san Andrés perseveró en la proclamación del Evangelio de Cristo y obró numerosos prodigios, devolviendo la salud a enfermos e invidentes.
+
+Al llegar a la ciudad de Patras, sanó de una gravísima dolencia a Maximila y a Estratocles, esposa y hermano respectivamente del procónsul romano. Los milagros y la palabra irrebatible del apóstol convirtieron a Cristo a la casi totalidad de los habitantes de Patras, lo que desató la furia de Egeas, el prefecto pagano de la comarca.
+
+Resuelto a silenciar la predicación apostólica, Egeas sentenció a Andrés a morir crucificado en una cruz en forma de aspa (en forma de «X»). Durante dos días completos suspendido en el madero, el apóstol continuó instruyendo y proclamando la Verdad a la multitud congregada en torno a él.
+
+Temiendo una rebelión popular al ver al pueblo profundamente conmovido por las enseñanzas del apóstol, Egeas ordenó suspender la ejecución y descolgarlo. Sin embargo, en el instante preciso en que los soldados intentaron desatarlo, el apóstol elevó su oración al Señor y entregó serenamente su alma a Dios.
+
+La venerable cabeza de san Andrés y los maderos de la cruz en la que consumó su martirio se conservan y veneran en la actualidad en el mismo lugar de su suplicio: la basílica patriarcal de San Andrés, en la ciudad de Patras, Grecia.`,
+		}
+	],
 };
