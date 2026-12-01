@@ -6524,4 +6524,29 @@ Temiendo una rebelión popular al ver al pueblo profundamente conmovido por las 
 La venerable cabeza de san Andrés y los maderos de la cruz en la que consumó su martirio se conservan y veneran en la actualidad en el mismo lugar de su suplicio: la basílica patriarcal de San Andrés, en la ciudad de Patras, Grecia.`,
 		}
 	],
+		"12-01": [ 
+		{
+		    name: "San Filareto el Misericordioso",
+		    title: "El Limosnero Inagotable, Ejemplo de Caridad Evangélica y Siervo Fiel",
+		    images: [	
+            	        "Img/FilaretoMisericordioso.webp",
+            	        "Img/FilaretoMisericordioso2.webp",
+            	        "Img/FilaretoMisericordioso3.webp",
+            	        "Img/FilaretoMisericordioso4.webp",
+		    ],
+			desc: `Hoy conmemoramos a san Filareto el Misericordioso. Vivió en el siglo VIII en Amnia de Paflagonia, en Asia Menor, y fue un dignatario noble y acaudalado.
+
+Consciente de los padecimientos de los necesitados, guardaba en su corazón las palabras del Salvador: «...en cuanto lo hicisteis a uno de estos mis hermanos más pequeños, a mí lo hicisteis» (Mateo 25:40). Cuando los ejércitos árabes asolaron Paflagonia, devastando las tierras y saqueando las propiedades de Filareto, el santo repartió entre los desposeídos lo poco que le restaba, aun soportando los constantes reproches de su esposa Teoseba.
+
+En cierta ocasión, un campesino desvalido acudió a Filareto pidiéndole un ternero para iniciar su propio rebaño, a lo cual el santo accedió de inmediato. Sin embargo, al quedar privada de su cría, la vaca comenzó a mugir lastimeramente. Teoseba increpó a su esposo diciéndole: «No tienes piedad de tu propia familia, hombre despiadado; ¿es que acaso ni siquiera sientes lástima por el animal? Has separado a la madre de su ternero». El santo, asintiendo a las palabras de su mujer, mandó llamar de vuelta al campesino y le ordenó llevarse también a la vaca.
+
+Durante un período de hambruna, san Filareto ensilló su asno y fue en busca de seis celemines de trigo. De regreso a su hogar, un indigente le imploró un poco de grano, por lo que Filareto le entregó un celemín entero. Al ver esto, Teoseba lo reprendió por favorecer a un extraño antes que el sustento de su propia casa, a lo que Filareto respondió entregando al hombre un segundo celemín. Colérica y sarcástica, Teoseba exclamó: «¡Para colmar tu terquedad, por qué no le entregas de una vez todo el grano!». Filareto cumplió de inmediato sus palabras: le otorgó toda la carga y le entregó además el asno para que pudiera transportarla con holgura. El Señor no desamparó a Su siervo, y al poco tiempo un viejo conocido le envió cuarenta celemines de trigo.
+
+Años más tarde, la emperatriz Irene buscaba una consorte digna para su hijo, el emperador Constantino VI, y envió emisarios imperiales a la región de Amnia. Teoseba se angustió al ver su despensa vacía, pero Filareto le indicó adecentar la casa y poner su confianza en Dios. Al enterarse los vecinos de la llegada de la comitiva imperial, abastecieron el hogar con viandas y provisiones para un suntuoso banquete. Los delegados quedaron profundamente conmovidos por la virtud, modestia y belleza de María, nieta de Filareto, y la eligieron como la prometida del emperador.
+
+Filareto fue colmado de honores, influencia y cuantiosas riquezas en la corte imperial; sin embargo, fiel a su espíritu ascético y desprendido, ofreció de inmediato un banquete para los pobres e hizo que sus siervos cargaran bolsas repletas de monedas de oro, plata y bronce para repartirlas sin distinción entre los mendigos.
+
+San Filareto reposó en el Señor a la edad de noventa años, siendo sepultado con devoción en un monasterio de Constantinopla.`,
+		}
+	],
 };
