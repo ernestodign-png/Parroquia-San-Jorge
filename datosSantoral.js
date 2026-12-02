@@ -6549,4 +6549,45 @@ Filareto fue colmado de honores, influencia y cuantiosas riquezas en la corte im
 San Filareto reposó en el Señor a la edad de noventa años, siendo sepultado con devoción en un monasterio de Constantinopla.`,
 		}
 	],
+		"12-02": [ 
+		{
+		    name: "San Porfirio de Kavsokalyvia",
+		    title: "El Anciano del Monte Athos, Confesor Clarividente y Siervo en el Sufrimiento",
+		    images: [	
+            	        "Img/PorfirioKavsokalyvia.webp",
+            	        "Img/PorfirioKavsokalyvia2.webp",
+            	        "Img/PorfirioKavsokalyvia3.webp",
+            	        "Img/PorfirioKavsokalyvia4.webp",
+            	        "Img/PorfirioKavsokalyvia5.webp",
+            	        "Img/PorfirioKavsokalyvia6.webp",
+            	        "Img/PorfirioKavsokalyvia7.webp",
+            	        "Img/PorfirioKavsokalyvia8.webp",
+            	        "Img/PorfirioKavsokalyvia9.webp",
+            	        "Img/PorfirioKavsokalyvia10.webp",
+            	        "Img/PorfirioKavsokalyvia11.webp",
+            	        "Img/PorfirioKavsokalyvia12.webp",
+            	        "Img/PorfirioKavsokalyvia13.webp",
+            	        "Img/PorfirioKavsokalyvia14.webp",
+		    ],
+			desc: `Hoy conmemoramos a nuestro Santo Anciano San Porfirio de Kavsokalyvia.
+
+San Porfirio nació en 1906 en la isla de Eubea, en el seno de una humilde familia de agricultores, y fue bautizado con el nombre de Evangelos. Para sostener a su familia, dejó la escuela primaria y trabajó en las labores agrícolas familiares; más adelante se desempeñó en una mina de carbón y en un almacén.
+
+Evangelos recibió los fundamentos de la fe de su padre, quien le enseñó la Paraklesis. Inspirado por la vida de san Juan el Morador de la Cabaña, ingresó en la comunidad monástica de Kavsokalyvia, en el Monte Athos, donde recibió la tonsura monástica a los catorce años con el nombre de Nicetas.
+
+El joven monje se entregó a la obediencia absoluta a sus padres espirituales. Se sometió a la estricta regla monástica de oración y ayuno, y trabajó talando árboles, tallando madera y transportando sacos de tierra a lo largo de grandes distancias para construir un huerto junto a la cabaña de san Jorge, donde residía. Su único lamento era que sus ancianos no le exigieran lo suficiente.
+
+Obligado a abandonar el Monte Athos a causa de una pleuresía severa, regresó a Eubea y fue ordenado sacerdote a los veintiún años por el arzobispo Porfirio III del Sinaí. El arzobispo le impuso su propio nombre y lo constituyó en confesor espiritual.
+
+Dotado con el don de la clarividencia, san Porfirio recibió a un gran número de visitantes, y su fama como santo confesor creció con rapidez.
+
+Durante la Segunda Guerra Mundial, sirvió a sus compatriotas afligidos como sacerdote en un hospital de Atenas. Durante treinta y cinco años escuchó confesiones, orientó con amor a sus hijos espirituales y sanó las almas y los cuerpos de muchas personas mediante sus dones espirituales.
+
+En 1984, para pesar de sus hijos espirituales, san Porfirio regresó a Kavsokalyvia para cumplir sus votos monásticos, ocupando la misma celda que se había visto obligado a abandonar en su juventud.
+
+San Porfirio continuó padeciendo diversas dolencias físicas, entre ellas una hemorragia gástrica constante que le impedía ingerir alimentos comunes, una hernia grave, un infarto de miocardio y la pérdida de visión en su ojo izquierdo a raíz de una intervención quirúrgica mal ejecutada.
+
+Habiendo sobrellevado todas sus pruebas con gracia angélica, el alma santa del Anciano Porfirio partió de este mundo en este mismo día del año 1991. Fue canonizado oficialmente en 2013.`,
+		}
+	],
 };
