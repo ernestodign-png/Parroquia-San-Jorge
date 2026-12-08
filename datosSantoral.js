@@ -6590,4 +6590,42 @@ San Porfirio continuó padeciendo diversas dolencias físicas, entre ellas una h
 Habiendo sobrellevado todas sus pruebas con gracia angélica, el alma santa del Anciano Porfirio partió de este mundo en este mismo día del año 1991. Fue canonizado oficialmente en 2013.`,
 		}
 	],
+"12-08": [
+  {
+    name: "San Patapio de Tebas",
+    title: "Venerable Asceta y Taumaturgo",
+    images: [
+      "Img/SanPatapioDeTebas-01.webp",
+      "Img/SanPatapioDeTebas-02.webp",
+      "Img/SanPatapioDeTebas-03.webp",
+      "Img/SanPatapioDeTebas-04.webp",
+      "Img/SanPatapioDeTebas-05.webp",
+      "Img/SanPatapioDeTebas-06.webp",
+      "Img/SanPatapioDeTebas-07.webp",
+      "Img/SanPatapioDeTebas-08.webp",
+      "Img/SanPatapioDeTebas-09.webp",
+      "Img/SanPatapioDeTebas-10.webp",
+      "Img/SanPatapioDeTebas-11.webp",
+    ],
+    desc: `🔸 8 de diciembre - San Patapio de Tebas 🔸
+
+Hoy conmemoramos a san Patapio de Tebas.
+
+San Patapio nació en el año 380 en la ciudad egipcia de Tebas y fue criado por sus piadosos padres. Recibió instrucción en ciencias, matemáticas, filosofía y retórica de los más insignes maestros alejandrinos.
+
+Consciente de la caducidad del mundo material, buscó la vida ascética y se retiró al desierto de Egipto. Allí, su combate contra las pasiones y su empeño por alcanzar todas las virtudes movieron a muchos a acudir a él en busca de su sabia guía. Al no hallar ya sosiego en el desierto, se retiró a una cueva de Corinto, donde habitó durante siete años.
+
+En el año 435, Patapio dejó su skete y se dirigió a Constantinopla. Sin darse a conocer, acudió al monasterio de Blanquerna y obtuvo una celda en la muralla de la ciudad. Mantuvo oculta su identidad y reanudó una vida de riguroso ayuno, vigilia y oración, como un simple monje.
+
+Por el poder del Señor, san Patapio obró numerosos milagros. Devolvió la vista a un niño ciego, sanó a un hombre aquejado de hidropesía, curó a una mujer que agonizaba mientras los gusanos devoraban su carne y libró de un espíritu maligno a un joven atormentado.
+
+El santo reposó en el Señor en el año 463, a los ochenta y tres años de edad, y fue sepultado en la iglesia de san Juan el Precursor, en Constantinopla.
+
+Para preservar sus reliquias de los otomanos tras la caída de Constantinopla en 1453, fueron devueltas a Corinto, tal como el santo había pedido en vida. Las llevaron a una cueva en lo alto de los montes Gerania, en Lutraqui, donde se edificó una pequeña ermita. Sus reliquias quedaron ocultas detrás de un muro de la cueva y, con el paso del tiempo, se olvidó su paradero.
+
+En 1904, el sacerdote Constantino Sosanis, debido a su gran estatura, mandó realizar algunas modificaciones en la pequeña capilla. La víspera del inicio de las obras, vio en sueños a un monje que le advirtió: «Ten cuidado al derribar el muro, pues estoy del otro lado. Soy san Patapio de Egipto».
+
+Al día siguiente, se hallaron bajo unas losas las fragantes reliquias de san Patapio. Sobre su pecho había una gran cruz de madera, y junto a él se encontraron un rollo de pergamino con su nombre y unas monedas romanas. Sus reliquias se conservan hasta el día de hoy en la cueva del monasterio de San Patapio, desde donde se domina el golfo de Corinto.`,
+  },
+],
 };
