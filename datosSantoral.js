@@ -6628,4 +6628,24 @@ En 1904, el sacerdote Constantino Sosanis, debido a su gran estatura, mandó rea
 Al día siguiente, se hallaron bajo unas losas las fragantes reliquias de san Patapio. Sobre su pecho había una gran cruz de madera, y junto a él se encontraron un rollo de pergamino con su nombre y unas monedas romanas. Sus reliquias se conservan hasta el día de hoy en la cueva del monasterio de San Patapio, desde donde se domina el golfo de Corinto.`,
   },
 ],
+  "12-09": [
+    {
+      name: "La Concepción de la Santísima Theotokos por santa Ana",
+      title: "La justa Ana concibe a la Madre de Dios",
+      images: ["Img/ConcepcionTheotokosSantaAna-01.webp", "Img/ConcepcionTheotokosSantaAna-02.webp", "Img/ConcepcionTheotokosSantaAna-03.webp", "Img/ConcepcionTheotokosSantaAna-04.webp", "Img/ConcepcionTheotokosSantaAna-05.webp", "Img/ConcepcionTheotokosSantaAna-06.webp", "Img/ConcepcionTheotokosSantaAna-07.webp", "Img/ConcepcionTheotokosSantaAna-08.webp"],
+      desc: `🔸 9 de diciembre - La Concepción de la Santísima Theotokos por santa Ana 🔸
+
+Hoy conmemoramos la Concepción de la Santísima Theotokos por santa Ana. La Virgen María fue concebida en el seno de la santa y justa Ana por la simiente de Joaquín. Solo nuestro Señor fue concebido y nació de la Theotokos sin unión con varón ni simiente humana, de un modo milagroso e inefable que Él solo conoce.
+
+La santa y justa Ana era la hija menor del sacerdote Natán, oriundo de Belén, y descendía de la tribu de Leví, del linaje de Aarón. Su esposo, san Joaquín, era oriundo de Galilea y descendía de la tribu de Judá, de la casa y linaje del rey David.
+
+Los piadosos esposos vivían en Nazaret de Galilea y llevaban cincuenta años de matrimonio. A pesar de su avanzada edad y de la esterilidad de Ana, nunca dejaron de confiar en que el Señor podía concederles un hijo. Como entre los judíos se tenía la falta de descendencia por castigo divino a causa de los pecados, el sumo sacerdote rechazó a Joaquín cuando este acudió a ofrecer un sacrificio en el Templo de Jerusalén.
+
+Afligido, Joaquín se retiró al desierto, donde ayunó y oró durante cuarenta días, implorando la misericordia de Dios. Entretanto, santa Ana oraba en su jardín con amargas lágrimas, suplicando al Señor que la bendijera con un hijo, así como había bendecido el seno de Sara al concederle a Isaac.
+
+En aquel momento, el arcángel Gabriel se apareció a santa Ana, ya anciana y estéril, y le anunció que el Señor había escuchado su oración: concebiría y daría a luz una descendencia de la que se hablaría en todo el mundo. El arcángel fue asimismo al encuentro de Joaquín y le comunicó la gozosa noticia.
+
+Así, nuestro Señor y Dios reveló, por el divino anuncio del arcángel Gabriel, que la anciana y estéril santa Ana concebiría milagrosamente a la Madre de Dios, quien habría de ser su templo viviente y su santa morada, y por quien Él vendría al mundo para nuestra salvación.`,
+    },
+  ],
 };
