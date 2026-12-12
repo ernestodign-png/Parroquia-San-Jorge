@@ -6648,4 +6648,53 @@ En aquel momento, el arcángel Gabriel se apareció a santa Ana, ya anciana y es
 Así, nuestro Señor y Dios reveló, por el divino anuncio del arcángel Gabriel, que la anciana y estéril santa Ana concebiría milagrosamente a la Madre de Dios, quien habría de ser su templo viviente y su santa morada, y por quien Él vendría al mundo para nuestra salvación.`,
     },
   ],
+  "12-12": [
+    {
+      name: "San Espiridión el Taumaturgo",
+      title: "Obispo de Tremitunte y defensor de la fe de Nicea",
+      images: [
+        "Img/SanEspiridion-01.webp",
+        "Img/SanEspiridion-02.webp",
+        "Img/SanEspiridion-03.webp",
+        "Img/SanEspiridion-04.webp",
+        "Img/SanEspiridion-05.webp",
+        "Img/SanEspiridion-06.webp",
+        "Img/SanEspiridion-07.webp",
+        "Img/SanEspiridion-08.webp",
+        "Img/SanEspiridion-09.webp",
+        "Img/SanEspiridion-10.webp",
+        "Img/SanEspiridion-11.webp",
+        "Img/SanEspiridion-12.webp",
+        "Img/SanEspiridion-13.webp",
+        "Img/SanEspiridion-14.webp",
+        "Img/SanEspiridion-15.webp",
+        "Img/SanEspiridion-16.webp",
+        "Img/SanEspiridion-17.webp",
+        "Img/SanEspiridion-18.webp",
+        "Img/SanEspiridion-19.webp",
+        "Img/SanEspiridion-20.webp",
+      ],
+      desc: `🔸 12 de diciembre - San Espiridión 🐑𓋾 🔸
+
+Hoy conmemoramos a san Espiridión el Taumaturgo, obispo de Tremitunte.
+
+San Espiridión nació en Chipre en el año 270. Era un humilde pastor de ovejas; contrajo matrimonio y tuvo una hija. Tras la muerte de su esposa, él y su hija, santa Irene, abrazaron la vida monástica. Poco después fue constituido obispo de Tremitunte.
+
+Con el mismo cuidado y amor con que apacentaba a sus ovejas, san Espiridión cuidaba de su rebaño espiritual. Por su gran piedad, su humildad y la generosidad con que socorría a los pobres, recibió el don de obrar milagros. Con sus oraciones puso fin a las sequías, expulsó demonios y sanó a los enfermos.
+
+Una noche, unos ladrones entraron en su redil para robarle las ovejas, pero una fuerza invisible les ató los pies al suelo. A la mañana siguiente, Espiridión encontró a los jóvenes, quienes, avergonzados, confesaron entre lágrimas lo sucedido. Por las oraciones del santo quedaron libres de aquellas ataduras invisibles. Al despedirlos, les regaló un carnero, y nunca más volvieron a robar.
+
+El sabio pastor fue invitado a participar, junto a los varones más doctos de su tiempo, en el Primer Concilio Ecuménico, celebrado en Nicea en el año 325.
+
+Para impedir que el santo confesara la fe, unos arrianos entraron de noche en los establos y decapitaron a los caballos en los que Espiridión viajaba al puerto de Salamina. El santo ordenó con serenidad a uno de sus servidores que volviese a colocarles las cabezas, y los caballos recobraron la vida. El servidor, por la prisa, puso por error cada cabeza en el cuerpo del caballo de distinto pelaje.
+
+Al llegar a Nicea, muchos se preguntaban por qué habían invitado al Concilio a aquel sacerdote de origen campesino, vestido con sencillez y sin instrucción. San Espiridión, sin embargo, confiaba en que el Espíritu Santo guiaría sus palabras.
+
+Al responder a un filósofo arriano, san Espiridión manifestó milagrosamente, con un fragmento de barro cocido, la unidad de las tres Personas divinas. Al pronunciar el nombre del Padre, brotó fuego del fragmento. Al pronunciar el nombre del Hijo, manó agua por debajo. Finalmente, al invocar al Espíritu Santo, el fragmento se redujo a polvo.
+
+El Concilio condenó la herejía arriana. San Espiridión regresó a Chipre, donde reposó en el Señor en el año 348.
+
+Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron trasladadas a la isla de Corfú, donde permanecen hasta hoy.`,
+    },
+  ],
 };
