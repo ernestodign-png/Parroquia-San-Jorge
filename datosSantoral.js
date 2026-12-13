@@ -6697,4 +6697,24 @@ El Concilio condenó la herejía arriana. San Espiridión regresó a Chipre, don
 Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron trasladadas a la isla de Corfú, donde permanecen hasta hoy.`,
     },
   ],
+  "12-13": [
+    {
+      name: "Domingo de los Santos Antepasados de Cristo",
+      title: "Los justos de la Antigua Alianza que aguardaron la venida del Señor",
+      fechaLiturgica: "2026-12-13",
+      images: ["Img/SantosAntepasadosDeCristo.webp"],
+      desc: `<p>🔸 13 de diciembre de 2026 · Domingo de los Santos Antepasados 🔸</p>
+<p>Hoy, segundo domingo antes de la Natividad, la Iglesia celebra la memoria de los Santos Antepasados de Cristo. En este día conmemoramos a todos los justos del Antiguo Testamento que aguardaron con fe y profetizaron la venida de Cristo, tanto a los que vivieron antes de que la Ley fuese dada a Moisés en el monte Sinaí como a los que vivieron bajo ella.</p>
+<p>Hoy se hace especial memoria del patriarca Abrahán, a quien Dios dijo:</p>
+<blockquote>«En tu descendencia serán bendecidas todas las naciones de la tierra» (Génesis 22:18).</blockquote>
+<p>En este icono de los Santos Antepasados se representan, de izquierda a derecha:</p>
+<ul>
+  <li>Primera fila (inferior): Adán, Enoc, Abrahán, Isaac y Jacob.</li>
+  <li>Segunda fila: Jeremías, Elías, Melquisedec, Noé y Zacarías.</li>
+  <li>Tercera fila: Samuel, Ezequiel, Eliseo y Moisés.</li>
+  <li>Cuarta fila (superior): Isaías, David, Daniel, Azarías, Ananías, Misael, Aarón y Josué.</li>
+</ul>
+<p>Texto e icono: <a href="https://www.instagram.com/p/Dg48cXrxn3H/" target="_blank" rel="noopener noreferrer">@apostle_icons</a>.</p>`,
+    },
+  ],
 };
