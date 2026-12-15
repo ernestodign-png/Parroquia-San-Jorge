@@ -6717,4 +6717,35 @@ Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron tras
 <p>Texto e icono: <a href="https://www.instagram.com/p/Dg48cXrxn3H/" target="_blank" rel="noopener noreferrer">@apostle_icons</a>.</p>`,
     },
   ],
+  "12-15": [
+    {
+      name: "San Eleuterio y santa Antía",
+      title: "Hieromártir y obispo de Iliria, y su madre mártir",
+      images: [
+        "Img/SanEleuterioYSantaAntia-01.webp",
+        "Img/SanEleuterioYSantaAntia-02.webp",
+        "Img/SanEleuterioYSantaAntia-03.webp",
+        "Img/SanEleuterioYSantaAntia-04.webp",
+        "Img/SanEleuterioYSantaAntia-05.webp",
+        "Img/SanEleuterioYSantaAntia-06.webp",
+        "Img/SanEleuterioYSantaAntia-07.webp",
+        "Img/SanEleuterioYSantaAntia-08.webp",
+        "Img/SanEleuterioYSantaAntia-09.webp",
+        "Img/SanEleuterioYSantaAntia-10.webp",
+        "Img/SanEleuterioYSantaAntia-11.webp",
+        "Img/SanEleuterioYSantaAntia-12.webp",
+        "Img/SanEleuterioYSantaAntia-13.webp"
+      ],
+      desc: `<p>🔸 15 de diciembre · San Eleuterio y santa Antía 🔸</p>
+<p>Hoy conmemoramos al santo hieromártir Eleuterio, obispo de Iliria, y a su santa madre, Antía.</p>
+<p>San Eleuterio nació en Roma en los últimos años del siglo I. Su padre servía al emperador romano, y su piadosa madre, Antía, era cristiana: había oído el Evangelio del apóstol Pablo y recibido de él el bautismo.</p>
+<p>Habiendo enviudado a temprana edad, Antía confió a su hijo al cuidado de Aniceto, obispo de Roma, quien lo instruyó en la fe. Al reconocer los dones espirituales del joven Eleuterio, el obispo lo ordenó diácono a los quince años, presbítero a los dieciocho y obispo de Iliria, en la actual Albania, a los veinte.</p>
+<p>Por la sabiduría, la elocuencia y el don de obrar milagros que Dios le había concedido, san Eleuterio condujo a muchos paganos a la fe cristiana. Al enterarse de ello, el emperador Adriano envió a un comandante llamado Félix con soldados para apresarlo y llevarlo a Roma.</p>
+<p>Eleuterio estaba predicando cuando Félix llegó a Iliria para arrestarlo. Al oír de sus labios las divinas palabras del Evangelio, el corazón de Félix se llenó de tal gozo que abrazó la fe cristiana. Eleuterio lo bautizó y se entregó voluntariamente a los soldados para que lo condujeran a Roma.</p>
+<p>Tras confesar su fe en Cristo ante el emperador Adriano, san Eleuterio fue condenado a crueles tormentos: lo pusieron sobre una parrilla de hierro al rojo vivo, sobre brasas encendidas; lo arrojaron a un caldero de brea y aceite hirvientes y lo entregaron a las fieras para que lo devorasen. Mas por la gracia de Dios salió ileso de estos tormentos.</p>
+<p>Finalmente, san Eleuterio recibió la corona del martirio al ser decapitado en el año 120. Su bienaventurada madre, santa Antía, se acercó sin temor a abrazar el cuerpo de su hijo mártir. Mientras lo besaba, también ella murió bajo la espada.</p>
+<p>Las santas e incorruptas reliquias de san Eleuterio se conservan hoy en la iglesia de la Dormición de la Theotokos, en Nea Jonia, Grecia.</p>
+<p>Texto e imágenes: <a href="https://www.instagram.com/p/Dg9HY47H10X/" target="_blank" rel="noopener noreferrer">@apostle_icons</a>.</p>`,
+    },
+  ],
 };
