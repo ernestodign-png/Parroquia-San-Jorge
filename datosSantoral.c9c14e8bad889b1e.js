@@ -6748,32 +6748,4 @@ Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron tras
 <p>Texto e imágenes: <a href="https://www.instagram.com/p/Dg9HY47H10X/" target="_blank" rel="noopener noreferrer">@apostle_icons</a>.</p>`,
     },
   ],
-  "12-18": [
-    {
-      name: "San Modesto de Jerusalén",
-      title: "Patriarca de Jerusalén y protector de los animales",
-      images: [
-        "Img/SanModestoDeJerusalen-01.webp",
-        "Img/SanModestoDeJerusalen-02.webp",
-        "Img/SanModestoDeJerusalen-03.webp",
-        "Img/SanModestoDeJerusalen-04.webp",
-        "Img/SanModestoDeJerusalen-05.webp",
-        "Img/SanModestoDeJerusalen-06.webp",
-        "Img/SanModestoDeJerusalen-07.webp",
-        "Img/SanModestoDeJerusalen-08.webp"
-      ],
-      desc: `<p>🔸 18 de diciembre · San Modesto de Jerusalén 🐐 🔸</p>
-<p>La <a href="https://iglesiaortodoxa.ar/days/2026-12-18" target="_blank" rel="noopener noreferrer">Arquidiócesis de Antioquía en Argentina</a> conmemora el 18 de diciembre a san Modesto, patriarca de Jerusalén y protector de los animales. La publicación original sigue la tradición que lo conmemora el 16 de diciembre.</p>
-<p>Dos santos llamados Modesto fueron obispos de Jerusalén, uno en el siglo IV y otro en el VII. Con el paso del tiempo, los relatos de sus vidas parecen haberse entrelazado en una sola tradición hagiográfica.</p>
-<p>Según el relato más antiguo, san Modesto nació en el año 298, de padres piadosos, en Sebastia, la actual Sivas, en Turquía. Su padre Eusebio, que era cristiano, fue encarcelado durante las persecuciones del emperador Maximiano.</p>
-<p>Cuando su madre, Teódula, supo lo sucedido, acudió a la cárcel con su hijo de cinco meses. Allí ella y su esposo padecieron el martirio. El niño Modesto fue confiado a un noble romano para que lo criase en el paganismo.</p>
-<p>Al crecer, Modesto supo que sus padres habían dado la vida por Cristo. Mientras buscaba sus sepulturas, lo encontró un orfebre ateniense, que lo llevó a Atenas y lo encomendó al cuidado del obispo. Tras recibir de él el bautismo, Modesto sanó milagrosamente al hermano del orfebre de una enfermedad mortal.</p>
-<p>Muerto el orfebre, sus hijos descubrieron que Modesto figuraba en el testamento. Movidos por el resentimiento, lo persuadieron con engaño para que los acompañase a Egipto con motivo de un negocio, y allí lo vendieron como esclavo. San Modesto permaneció siete años en esclavitud; mediante su palabra, sus oraciones y su sabiduría, condujo a su amo a la fe en Cristo y obtuvo la libertad.</p>
-<p>Cuando emprendía una peregrinación a Tierra Santa, murió el patriarca de Jerusalén y san Modesto fue ordenado en su lugar.</p>
-<p>Siendo patriarca, san Modesto obró numerosos milagros. En cierta ocasión murieron todos los animales de un hombre porque una serpiente había envenenado la fuente de la que bebían. El santo acudió a la fuente, devolvió la vida a todos los animales y dio muerte a la serpiente.</p>
-<p>Tiempo después fueron a Jerusalén los hijos del orfebre que lo habían vendido, sin saber que Modesto había recobrado la libertad y era ya patriarca. Aunque podía castigarlos, el santo los abrazó y les dio hospedaje.</p>
-<p>El virtuoso santo descansó en el Señor a los noventa y siete años.</p>
-<p>Texto e imágenes: <a href="https://www.instagram.com/p/Dg_hqlXH7u_/" target="_blank" rel="noopener noreferrer">@apostle_icons</a>. Primer icono: <a href="https://www.instagram.com/icons.nikipanagiotidou/" target="_blank" rel="noopener noreferrer">@icons.nikipanagiotidou</a>.</p>`,
-    },
-  ],
 };
