@@ -6748,4 +6748,95 @@ Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron tras
 <p>Texto e imágenes: <a href="https://www.instagram.com/p/Dg9HY47H10X/" target="_blank" rel="noopener noreferrer">@apostle_icons</a>.</p>`,
     },
   ],
+  "12-04": [
+    {
+      "name": "Santa Bárbara de Heliópolis",
+      "title": "Gran Mártir",
+      "images": [
+        "Img/SantaBarbara-01.webp",
+        "Img/SantaBarbara-02.webp",
+        "Img/SantaBarbara-03.webp",
+        "Img/SantaBarbara-04.webp",
+        "Img/SantaBarbara-05.webp",
+        "Img/SantaBarbara-06.webp",
+        "Img/SantaBarbara-07.webp",
+        "Img/SantaBarbara-08.webp",
+        "Img/SantaBarbara-09.webp",
+        "Img/SantaBarbara-10.webp",
+        "Img/SantaBarbara-11.webp",
+        "Img/SantaBarbara-12.webp",
+        "Img/SantaBarbara-13.webp",
+        "Img/SantaBarbara-14.webp",
+        "Img/SantaBarbara-15.webp",
+        "Img/SantaBarbara-16.webp"
+      ],
+      "desc": "<p>🔸 4 de diciembre · Santa Bárbara ♖ 🔸</p>\n<p>Hoy conmemoramos a la santa gran mártir Bárbara de Heliópolis, la actual Baalbek, en el Líbano. Padeció el martirio durante el reinado del emperador romano Maximiano (286–305).</p>\n<p>Tras la muerte de su madre, su padre Dióscoro, un rico pagano de Heliópolis, en la Siria romana, decidió apartar a su hija de la mirada de los extraños y la recluyó en una alta torre.</p>\n<p>Al contemplar desde allí los ríos, los prados y las estrellas del firmamento, Bárbara quedó sobrecogida por la belleza de la creación y comenzó a preguntarse por su Creador. Convencida de que los ídolos sin alma, labrados por manos humanas, no podían haber creado el mundo, ardió en deseos de conocer al Dios verdadero e hizo voto de conservar su virginidad.</p>\n<p>Muchos solicitaron su mano, pero ella los rechazó a todos. Dióscoro, creyendo que la reclusión era la causa de su desinterés por los pretendientes, le permitió salir de la torre. En la ciudad, Bárbara conoció a unas jóvenes cristianas que le enseñaron la fe en el Dios trino. Por providencia divina, llegó a Heliópolis un sacerdote bajo la apariencia de un mercader, y ella recibió de él el bautismo.</p>\n<p>Entretanto, Dióscoro había mandado construir en su casa un baño suntuoso con dos ventanas. En su ausencia, Bárbara pidió a los obreros que abriesen una tercera, en honor de la Santísima Trinidad. Con su dedo trazó una cruz en una de las paredes de mármol, como si la hubiese grabado con un instrumento de hierro. Desde entonces, las aguas de aquel baño obraban curaciones milagrosas.</p>\n<p>Cuando su padre regresó, Bárbara le explicó lo que había hecho y confesó su fe en Cristo. Dióscoro, encolerizado, quiso herirla con su espada. La santa huyó a una cueva, pero unos pastores revelaron su escondite. Su padre la golpeó y la entregó a Marciano, prefecto de la ciudad. Tras someterla a nuevos tormentos, entre ellos el desollamiento, Marciano ordenó decapitarla. El propio Dióscoro ejecutó la sentencia en el año 305.</p>\n<p>La tradición refiere que, inmediatamente después del martirio de la santa, un rayo dio muerte a Dióscoro y a Marciano.</p>\n<p>En el siglo VI, las santas reliquias fueron trasladadas a Constantinopla. Seiscientos años después las llevó a Kiev Bárbara, hija del emperador Alejo Comneno (1081–1118) y esposa del príncipe Miguel Iziaslávich. Hoy reposan en la catedral de San Vladímir de Kiev.</p>"
+    },
+    {
+      "name": "San Juan Damasceno",
+      "title": "Presbítero, himnógrafo y defensor de los santos iconos",
+      "images": [
+        "Img/SanJuanDamasceno-01.webp",
+        "Img/SanJuanDamasceno-02.webp",
+        "Img/SanJuanDamasceno-03.webp",
+        "Img/SanJuanDamasceno-04.webp",
+        "Img/SanJuanDamasceno-05.webp",
+        "Img/SanJuanDamasceno-06.webp",
+        "Img/SanJuanDamasceno-07.webp",
+        "Img/SanJuanDamasceno-08.webp",
+        "Img/SanJuanDamasceno-09.webp",
+        "Img/SanJuanDamasceno-10.webp"
+      ],
+      "desc": "<p>🔸 4 de diciembre · San Juan Damasceno ✍️ 🔸</p>\n<p>Hoy conmemoramos también a san Juan Damasceno, santo monje, presbítero, himnógrafo y apologista del siglo VIII, defensor de la veneración de los iconos. Entre sus obras se cuentan algunas de las refutaciones escritas del islam más antiguas que se conservan.</p>\n<p>San Juan nació en el año 676 en una familia ilustre. Dominaba el griego, el siríaco y el árabe. Aunque creció en Damasco bajo dominio musulmán, la fe cristiana de su familia no provocó enemistad entre sus compatriotas musulmanes, que lo tenían en gran estima.</p>\n<p>Educado por un monje siciliano, se distinguió en la teología, las matemáticas, la música y la astronomía. Como su padre y su abuelo, desempeñó un alto cargo al servicio del califa omeya.</p>\n<p>Entretanto, en Constantinopla, la primera iconoclasia bizantina (726–787) comenzó a asolar el Imperio. Contra la prohibición de los iconos impuesta en el año 726 por el emperador León III el Isaurio, san Juan escribió tres tratados en defensa de las sagradas imágenes, entre las primeras respuestas conocidas a aquella prohibición. Su defensa de la Encarnación y de las santas imágenes contribuyó a la enseñanza del VII Concilio Ecuménico, que en el año 787 confirmó la veneración de los iconos.</p>\n<p>Como no podía castigarlo fuera de los confines del Imperio, el emperador iconoclasta procuró enemistar a Juan con el califa. Le envió una carta falsificada en la que Juan supuestamente prometía traicionar al califa para devolver Damasco al dominio bizantino.</p>\n<p>El califa desoyó la protesta de inocencia de Juan y mandó cortarle la mano derecha, con la que escribía. El santo oró ante un icono de la Theotokos y su mano le fue restituida milagrosamente. En acción de gracias, hizo labrar en plata una réplica de su mano y la colocó en el icono, conocido desde entonces como la Panagía Trijerusa, «la de las tres manos».</p>\n<p>San Juan abrazó después la vida monástica en Mar Saba, en Jerusalén. Allí dejó el icono de la Trijerusa y reposó en paz en el año 749. El icono se conserva hoy en el monasterio de Hilandar, en el Monte Athos.</p>\n<p>Entre sus escritos e himnos se cuenta el tratado Sobre las herejías, cuyo último capítulo, sobre la herejía de los ismaelitas, ofrece una de las primeras refutaciones cristianas del islam.</p>"
+    }
+  ],
+  "12-05": [
+    {
+      "name": "San Sabas el Santificado",
+      "title": "Venerable abad y fundador de la Gran Laura",
+      "images": [
+        "Img/SanSabas-01.webp",
+        "Img/SanSabas-02.webp",
+        "Img/SanSabas-03.webp",
+        "Img/SanSabas-04.webp",
+        "Img/SanSabas-05.webp",
+        "Img/SanSabas-06.webp",
+        "Img/SanSabas-07.webp",
+        "Img/SanSabas-08.webp",
+        "Img/SanSabas-09.webp",
+        "Img/SanSabas-10.webp",
+        "Img/SanSabas-11.webp",
+        "Img/SanSabas-12.webp"
+      ],
+      "desc": "<p>🔸 5 de diciembre · San Sabas el Santificado 🔸</p>\n<p>Hoy conmemoramos a san Sabas el Santificado, santo monje y abad que fundó en Tierra Santa la Gran Laura, conocida también como Mar Saba, uno de los monasterios que más tiempo han permanecido habitados de forma continua.</p>\n<p>Nació en el año 439 de padres piadosos, en Mutalasca de Capadocia, la actual Talas, en Turquía. A los ocho años ingresó en el cercano monasterio Flaviano, donde aprendió pronto a leer y adquirió un profundo conocimiento de las Sagradas Escrituras. A los diecisiete años recibió la tonsura monástica.</p>\n<p>En 456, tras diez años en el monasterio Flaviano, marchó al monasterio de san Eutimio el Grande, en Jerusalén. Al reconocer sus dones espirituales, san Eutimio guio con diligencia al joven monje. Ambos vivieron como ermitaños en el desierto, entregados a la oración y al ayuno riguroso.</p>\n<p>Tras el reposo de san Eutimio en 473, san Sabas perseveró en la ascesis en una cueva próxima al monasterio de san Gerásimo del Jordán. En 478 se trasladó a una cueva en los riscos del torrente Cedrón, al sudeste de Jerusalén.</p>\n<p>Como muchos discípulos acudían a él para que los guiase en la vida monástica, estableció un eremitorio que llegó a conocerse como la Gran Laura y más tarde recibió, en honor suyo, el nombre de Mar Saba. Condujo a los monjes en la vida cenobítica, consagrada a la observancia comunitaria, al culto y al trabajo manual.</p>\n<p>En 491, el patriarca Salustio de Jerusalén lo ordenó presbítero y, en 494, lo nombró archimandrita de todos los monasterios de Palestina.</p>\n<p>Por sus insignes virtudes, Dios le concedió el don de obrar milagros. Hizo brotar manantiales y obtuvo lluvias en parajes áridos y estériles; con la oración sanó a los enfermos y expulsó demonios.</p>\n<p>San Sabas defendió la fe ortodoxa frente al monofisismo y al origenismo. Viajó personalmente a Constantinopla para implorar al emperador Anastasio I, en 511, y al emperador Justiniano, en 531, que acogiesen las definiciones del IV Concilio Ecuménico de Calcedonia y rechazasen las falsas doctrinas.</p>\n<p>Reposó en paz en el año 532, a los noventa y cuatro años. Sus santas reliquias y su báculo se conservan en el monasterio de Mar Saba.</p>"
+    }
+  ],
+  "12-06": [
+    {
+      "name": "San Nicolás de Mira",
+      "title": "Arzobispo de Mira en Licia y Taumaturgo",
+      "images": [
+        "Img/SanNicolasDeMira-01.webp",
+        "Img/SanNicolasDeMira-02.webp",
+        "Img/SanNicolasDeMira-03.webp",
+        "Img/SanNicolasDeMira-04.webp",
+        "Img/SanNicolasDeMira-05.webp",
+        "Img/SanNicolasDeMira-06.webp",
+        "Img/SanNicolasDeMira-07.webp",
+        "Img/SanNicolasDeMira-08.webp",
+        "Img/SanNicolasDeMira-09.webp",
+        "Img/SanNicolasDeMira-10.webp",
+        "Img/SanNicolasDeMira-11.webp",
+        "Img/SanNicolasDeMira-12.webp",
+        "Img/SanNicolasDeMira-13.webp",
+        "Img/SanNicolasDeMira-14.webp",
+        "Img/SanNicolasDeMira-15.webp",
+        "Img/SanNicolasDeMira-16.webp",
+        "Img/SanNicolasDeMira-17.webp",
+        "Img/SanNicolasDeMira-18.webp",
+        "Img/SanNicolasDeMira-19.webp"
+      ],
+      "desc": "<p>🔸 6 de diciembre · San Nicolás de Mira 🚢 🔸</p>\n<p>Hoy conmemoramos a san Nicolás el Taumaturgo, arzobispo de Mira.</p>\n<p>El bienaventurado niño nació en el año 270 en Pátara de Licia, en Asia Menor. Según la tradición, aun siendo lactante observaba el ayuno de la Iglesia, absteniéndose de la leche materna los miércoles y viernes.</p>\n<p>Distinguido por su conocimiento de las Sagradas Escrituras, fue ordenado presbítero por su tío, obispo de Pátara. Apacentó a su grey con suma generosidad y distribuyó toda su herencia entre los pobres.</p>\n<p>En Mira vivía un hombre tan agobiado por las deudas que pensaba entregar a sus tres hijas a la prostitución. Al saberlo, el santo acudió de noche y sin ser visto a su casa, e introdujo por la ventana una bolsa de monedas de oro. Así pudo el padre darles dote y casarlas honradamente.</p>\n<p>Favorecido con el don de obrar milagros, san Nicolás sanó a muchos enfermos. Durante una peregrinación a Tierra Santa vio que unos demonios procuraban hundir la nave. Al desatarse una violenta tempestad, el santo calmó las olas con sus oraciones. Muchas veces se mostró pronto auxilio de los navegantes y libertador de cuantos estaban en peligro en el mar.</p>\n<p>Tras su consagración como obispo de Mira, la actual Demre, en Turquía, fue para su grey ejemplo de ascesis, mansedumbre, bondad y amor. Durante las persecuciones de Diocleciano sufrió prisión y tormentos, y fue liberado al subir al trono el santo emperador Constantino.</p>\n<p>Sin menoscabo de su mansedumbre, san Nicolás manifestaba gran celo por la fe y derribó ídolos y templos paganos. En 325 participó en el I Concilio Ecuménico. Según la tradición, allí abofeteó a Arrio, que sostenía la herejía condenada por el Concilio.</p>\n<p>Cuando un gobernador local accedió, por soborno, a condenar a muerte a tres inocentes, el santo arrebató resueltamente la espada de manos del verdugo antes de que ejecutase la sentencia. Reprendió al gobernador por su corrupción y este se arrepintió. Libró también a otros tres oficiales militares sentenciados injustamente, apareciéndose en sueños al emperador Constantino para revelarle su inocencia.</p>\n<p>San Nicolás reposó en paz en el año 343.</p>"
+    }
+  ],
 };
