@@ -6839,4 +6839,58 @@ Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron tras
       "desc": "<p>🔸 6 de diciembre · San Nicolás de Mira 🚢 🔸</p>\n<p>Hoy conmemoramos a san Nicolás el Taumaturgo, arzobispo de Mira.</p>\n<p>El bienaventurado niño nació en el año 270 en Pátara de Licia, en Asia Menor. Según la tradición, aun siendo lactante observaba el ayuno de la Iglesia, absteniéndose de la leche materna los miércoles y viernes.</p>\n<p>Distinguido por su conocimiento de las Sagradas Escrituras, fue ordenado presbítero por su tío, obispo de Pátara. Apacentó a su grey con suma generosidad y distribuyó toda su herencia entre los pobres.</p>\n<p>En Mira vivía un hombre tan agobiado por las deudas que pensaba entregar a sus tres hijas a la prostitución. Al saberlo, el santo acudió de noche y sin ser visto a su casa, e introdujo por la ventana una bolsa de monedas de oro. Así pudo el padre darles dote y casarlas honradamente.</p>\n<p>Favorecido con el don de obrar milagros, san Nicolás sanó a muchos enfermos. Durante una peregrinación a Tierra Santa vio que unos demonios procuraban hundir la nave. Al desatarse una violenta tempestad, el santo calmó las olas con sus oraciones. Muchas veces se mostró pronto auxilio de los navegantes y libertador de cuantos estaban en peligro en el mar.</p>\n<p>Tras su consagración como obispo de Mira, la actual Demre, en Turquía, fue para su grey ejemplo de ascesis, mansedumbre, bondad y amor. Durante las persecuciones de Diocleciano sufrió prisión y tormentos, y fue liberado al subir al trono el santo emperador Constantino.</p>\n<p>Sin menoscabo de su mansedumbre, san Nicolás manifestaba gran celo por la fe y derribó ídolos y templos paganos. En 325 participó en el I Concilio Ecuménico. Según la tradición, allí abofeteó a Arrio, que sostenía la herejía condenada por el Concilio.</p>\n<p>Cuando un gobernador local accedió, por soborno, a condenar a muerte a tres inocentes, el santo arrebató resueltamente la espada de manos del verdugo antes de que ejecutase la sentencia. Reprendió al gobernador por su corrupción y este se arrepintió. Libró también a otros tres oficiales militares sentenciados injustamente, apareciéndose en sueños al emperador Constantino para revelarle su inocencia.</p>\n<p>San Nicolás reposó en paz en el año 343.</p>"
     }
   ],
+  "11-18": [
+    {
+      "name": "San Platón de Ancira",
+      "title": "Gran Mártir de Ancira",
+      "images": [
+        "Img/SanPlatonDeAncira-01.webp",
+        "Img/SanPlatonDeAncira-02.webp"
+      ],
+      "desc": "<p>🔸 18 de noviembre: San Platón de Ancira 🔸</p>\n<p>Hoy conmemoramos a san Platón, gran mártir de Ancira.</p>\n<p>Hermano del santo mártir Antíoco el Médico, Platón nació en el siglo III en la ciudad de Ancira, en Galacia. Siendo aún joven, salió de su casa y predicó con celo la Palabra de Dios por numerosas ciudades. Admirados por la fuerza de convicción, la inteligencia y la belleza de su palabra, muchos paganos se convirtieron a Cristo.</p>\n<p>Al saberlo, el gobernador Agripino mandó apresarlo y llevarlo a juicio al templo de Zeus. Procuró apartarlo de Cristo mediante halagos: le dijo que podría igualar a su homónimo, el gran filósofo Platón, con tal de que venerara a los dioses paganos, como lo habían hecho los antiguos filósofos.</p>\n<p>El mártir respondió que la sabiduría del filósofo Platón, aun siendo grande, era limitada frente a la sabiduría verdadera, eterna e ilimitada del Evangelio. El juez le ofreció entonces a su hermosa sobrina por esposa si renegaba de Cristo, pero Platón se negó.</p>\n<p>Agotada la paciencia del gobernador, mandó a sus soldados que golpearan sin piedad al santo y lo arrojaran a la cárcel. Días después, le dieron otra ocasión de sacrificar a los dioses paganos, poniendo ante él los instrumentos de tormento: calderas hirvientes, hierros candentes y garfios afilados.</p>\n<p>Platón volvió a negarse con firmeza a adorar los ídolos. Lo tendieron entonces sobre un lecho de bronce incandescente y lo azotaron con bolas de hierro candente. Le arrancaron tiras de piel de la espalda y lo golpearon hasta dejarlo irreconocible.</p>\n<p>En medio de los tormentos, san Platón exclamó: «Atorméntame con mayor dureza, para que se vean más claramente tu inhumanidad y mi perseverancia». Lo arrojaron de nuevo a la cárcel, esta vez sin alimento ni agua.</p>\n<p>Días después, los guardias se admiraron de hallarlo aún vivo en su celda. Él les dijo: «Vosotros os saciáis con carne; yo, con santas oraciones. El vino os alegra, mas a mí me alegra Cristo, la Vid verdadera».</p>\n<p>Por última vez le ofrecieron la libertad con tal de que dijera: «Grande es el dios Apolo». El santo rehusó sin temor. Finalmente, en el año 266, Agripino mandó decapitar a san Platón.</p>"
+    }
+  ],
+  "11-21": [
+    {
+      "name": "Entrada de la Theotokos al Templo",
+      "title": "Gran Fiesta de la Santísima Soberana Nuestra, Madre de Dios y Siempre Virgen María",
+      "images": [
+        "Img/EntradaTheotokosTemplo-01.webp",
+        "Img/EntradaTheotokosTemplo-02.webp",
+        "Img/EntradaTheotokosTemplo-03.webp",
+        "Img/EntradaTheotokosTemplo-04.webp",
+        "Img/EntradaTheotokosTemplo-05.webp",
+        "Img/EntradaTheotokosTemplo-06.webp",
+        "Img/EntradaTheotokosTemplo-07.webp",
+        "Img/EntradaTheotokosTemplo-08.webp",
+        "Img/EntradaTheotokosTemplo-09.webp",
+        "Img/EntradaTheotokosTemplo-10.webp"
+      ],
+      "desc": "<p>🔸 21 de noviembre: Entrada de la Theotokos al Templo ⛪ 🔸</p>\n<p>Hoy celebramos la Gran Fiesta de la Entrada al Templo de nuestra Santísima Soberana, la Theotokos y Siempre Virgen María. Esta fiesta manifiesta su entrega total a Dios y su disposición para la vocación que había de recibir: ser Madre del Verbo encarnado.</p>\n<p>Los santos Joaquín y Ana, a quienes el Señor bendijo con una hija santísima pese a su esterilidad, prometieron que la niña se criaría en el Templo, consagrándola a Dios como vaso santo.</p>\n<p>Según el Protoevangelio de Santiago, cuando la Virgen María cumplió tres años, Joaquín y Ana cumplieron su promesa al Señor. Joaquín reunió a las doncellas de la vecindad y dispuso que precedieran a la Virgen con sus lámparas, acompañándola desde Nazaret hasta el Templo de Jerusalén.</p>\n<p>Llena de gozo al disponerse a consagrarse al servicio del Señor, la joven Virgen corrió hacia el Templo y se adelantó a sus padres y a las doncellas que la acompañaban. Se arrojó a los brazos del sumo sacerdote Zacarías, padre de san Juan el Precursor, que la aguardaba a la entrada del Templo.</p>\n<p>Zacarías la bendijo diciendo: «En ti ha glorificado Él tu nombre en todas las generaciones. En ti revelará la Redención que ha preparado para su pueblo en los últimos días».</p>\n<p>Zacarías condujo entonces a la niña al Santo de los Santos, adonde solo podía entrar el sumo sacerdote una vez al año, en el Día de la Expiación. La puso sobre las gradas del altar y descendió sobre ella la gracia del Señor. Ella se levantó y manifestó su gozo con una danza, mientras el asombro se apoderaba de cuantos la contemplaban.</p>\n<p>Durante su servicio en el Templo, la Santísima Virgen fue asistida y nutrida con alimento celestial por el arcángel Gabriel. En el icono se lo representa en la parte superior izquierda, llevándole pan: bella prefiguración de la Anunciación y del Cuerpo de Cristo en la Santa Eucaristía. Permaneció doce años en el Templo, al cabo de los cuales fue confiada a la custodia de san José el Desposado.</p>"
+    }
+  ],
+  "11-26": [
+    {
+      "name": "San Estiliano de Paflagonia",
+      "title": "Venerable Asceta y Protector de los Niños",
+      "images": [
+        "Img/SanEstilianoDePaflagonia-01.webp",
+        "Img/SanEstilianoDePaflagonia-02.webp",
+        "Img/SanEstilianoDePaflagonia-03.webp",
+        "Img/SanEstilianoDePaflagonia-04.webp",
+        "Img/SanEstilianoDePaflagonia-05.webp",
+        "Img/SanEstilianoDePaflagonia-06.webp",
+        "Img/SanEstilianoDePaflagonia-07.webp",
+        "Img/SanEstilianoDePaflagonia-08.webp",
+        "Img/SanEstilianoDePaflagonia-09.webp",
+        "Img/SanEstilianoDePaflagonia-10.webp",
+        "Img/SanEstilianoDePaflagonia-11.webp",
+        "Img/SanEstilianoDePaflagonia-12.webp",
+        "Img/SanEstilianoDePaflagonia-13.webp",
+        "Img/SanEstilianoDePaflagonia-14.webp",
+        "Img/SanEstilianoDePaflagonia-15.webp"
+      ],
+      "desc": "<p>🔸 26 de noviembre: San Estiliano 👶🔸</p>\n<p>Hoy conmemoramos a san Estiliano de Paflagonia, patrono y protector de los niños, nacidos y por nacer, de los huérfanos y de los esposos que procuran concebir.</p>\n<p>San Estiliano nació en el siglo VI en Adrianópolis, la actual Eskipazar, en Turquía. Desde temprana edad resolvió consagrar su vida al servicio del Señor. Cuando, al morir sus padres, heredó una gran fortuna, la repartió íntegramente entre los pobres y abrazó la vida monástica.</p>\n<p>Al suscitar su celo ascético, su sabiduría y su piedad la envidia de los monjes, dejó el monasterio para unirse a los eremitas del desierto. Se retiró a una cueva, donde se ejercitaba en la oración y el ayuno. Sin embargo, no se apartó enteramente de la gente: regresaba con frecuencia a Paflagonia para ofrecerle dirección espiritual.</p>\n<p>En una de esas visitas, tan lleno del Espíritu Santo se sintió Estiliano que puso su mano sobre la cabeza de un niño enfermo, algo que hasta entonces no se había atrevido a hacer. Por su brazo extendido obró el poder del Señor, y el niño recobró de inmediato la salud.</p>\n<p>La santidad de Estiliano se hizo manifiesta a los habitantes de Paflagonia, y a su cueva acudieron pronto quienes padecían dolencias del cuerpo y quienes sufrían en el alma. Por sus oraciones sanaban los enfermos, y mujeres que no habían podido concebir llegaron a tener hijos.</p>\n<p>Estiliano se dedicó de manera especial al cuidado de los niños y sanó incluso a quienes padecían enfermedades sin esperanza de curación. Como muchas familias le confiaban el cuidado y la formación espiritual de sus hijos, buscó un lugar más amplio y llamó en su ayuda a otros eremitas.</p>\n<p>Aquella obra pudo haber sido la primera de su género: un lugar donde las madres podían dejar a sus hijos al cuidado de otros mientras atendían los quehaceres del hogar.</p>\n<p>En cierta ocasión, unos hombres movidos por la codicia propusieron al humilde Estiliano hacer negocio con sus dones. Él sonrió y les respondió que ya había recibido por adelantado la recompensa por sus servicios cuando descendió sobre él la paz del Espíritu Santo.</p>\n<p>San Estiliano llegó a edad muy avanzada y reposó en paz, conservando en el rostro una leve sonrisa.</p>\n<p>Su venerable cráneo se custodia en el monasterio de la Santísima Trinidad de Saika, en el municipio de Agrafa, Grecia.</p>"
+    }
+  ],
 };
