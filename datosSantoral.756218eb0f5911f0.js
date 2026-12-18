@@ -6966,5 +6966,19 @@ Tras la caída de Constantinopla, sus santas e incorruptas reliquias fueron tras
 <p>Tiempo después llegaron a Jerusalén los hijos del orfebre que lo habían vendido como esclavo, sin saber que aquel a quien habían hecho daño había recobrado la libertad y era ya patriarca. Aunque podía castigarlos, san Modesto los abrazó y los hospedó.</p>
 <p>El virtuoso santo descansó a los noventa y siete años.</p>`,
     },
+    {
+      name: "San Sebastián",
+      title: "Santo mártir de Roma",
+      images: ["Img/SanSebastian-01.webp", "Img/SanSebastian-02.webp", "Img/SanSebastian-03.webp", "Img/SanSebastian-04.webp", "Img/SanSebastian-05.webp", "Img/SanSebastian-06.webp"],
+      desc: `<p>Hoy conmemoramos al santo mártir san Sebastián. Padeció por Cristo en Roma durante las persecuciones del emperador Diocleciano (284–305).</p>
+<p>Nacido en la Galia (actual Francia), san Sebastián se formó en Mediolanum (Milán, Italia) y sirvió como jefe de la guardia imperial romana. Mantuvo en secreto su fe cristiana, no por temor, sino para poder socorrer con discreción y mayor eficacia a sus hermanos perseguidos.</p>
+<p>Cuando los hermanos Marcelino y Marcos, dos cristianos de noble linaje, fueron encarcelados por confesar su fe, sus padres paganos trataron de persuadirlos de que renunciaran a Cristo para salvar la vida.</p>
+<p>La resolución inicial de los hermanos de padecer el martirio comenzaba a flaquear, pero san Sebastián los persuadió de soportar sus sufrimientos por el gozo eterno del Reino de los Cielos. También logró convertir a Cristo a sus padres, y Tranquilino, el padre de ambos, llegó a ser sacerdote.</p>
+<p>El carcelero de los hermanos, llamado Nicostrato, estaba casado con una mujer llamada Zoe, que había perdido el habla seis años antes. Su voz le fue devuelta milagrosamente cuando san Sebastián trazó sobre su frente la señal de la cruz.</p>
+<p>Así, Zoe y Nicostrato también llegaron a creer en Cristo, y toda su familia recibió el bautismo. Tan agradecido quedó Nicostrato que sacó a Marcelino y Marcos de sus celdas. Ambos llegaron a ser diáconos.</p>
+<p>Por sus curaciones milagrosas y por la elocuencia con que predicaba la Palabra de Dios, san Sebastián convirtió a miles a Cristo. Muchos de ellos, entre los que se contaban santa Zoe, san Nicostrato, san Marcelino, san Marcos y san Tranquilino, fueron torturados y martirizados por confesar su fe.</p>
+<p>Al llamar la atención de Diocleciano, san Sebastián fue arrestado y condenado a ser atado a un árbol y asaeteado. Una mujer llamada Irene, esposa de san Cástulo, fue de noche a sepultarlo, pero lo halló milagrosamente con vida y lo llevó a su casa, donde se recuperó de sus heridas.</p>
+<p>Los cristianos instaron a san Sebastián a que abandonara Roma, pero el celoso santo se negó. En un templo pagano, denunció públicamente al impío emperador, por lo que los soldados romanos lo mataron a golpes de bastón. Así entregó su alma san Sebastián en el año 288 de nuestra era.</p>`,
+    },
   ],
 };
