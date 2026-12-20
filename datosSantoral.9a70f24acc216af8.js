@@ -1,4 +1,59 @@
 window.SANTORAL_DB = {
+            "12-20": [
+                {
+                    "id": "san-ignacio-de-antioquia",
+                    "name": "San Ignacio de Antioquía",
+                    "title": "HIEROMÁRTIR Y PORTADOR DE DIOS",
+                    "images": [
+                        "Img/12-20-ignacio-01.webp",
+                        "Img/12-20-ignacio-02.webp",
+                        "Img/12-20-ignacio-03.webp",
+                        "Img/12-20-ignacio-04.webp",
+                        "Img/12-20-ignacio-05.webp",
+                        "Img/12-20-ignacio-06.webp",
+                        "Img/12-20-ignacio-07.webp",
+                        "Img/12-20-ignacio-08.webp",
+                        "Img/12-20-ignacio-09.webp",
+                        "Img/12-20-ignacio-10.webp",
+                        "Img/12-20-ignacio-11.webp",
+                        "Img/12-20-ignacio-12.webp"
+                    ],
+                    "desc": "<p>Hoy conmemoramos a san Ignacio, hieromártir y portador de Dios de Antioquía. Discípulo de san Juan, apóstol y evangelista, se lo cuenta entre los Padres Apostólicos de la Iglesia.</p>\n<p>Según la Santa Tradición, nuestro Señor Jesucristo tenía en brazos a Ignacio cuando era niño al decir que quien se humilla como un pequeño es el mayor en el Reino de los Cielos (Mateo 18:4).</p>\n<p>Ignacio sucedió a san Evodio como obispo de Antioquía y sostuvo a su comunidad en un tiempo de persecución. Cuando el emperador Trajano, tras una victoria militar, ordenó ofrecer sacrificios a los dioses paganos, Ignacio compareció ante él en Antioquía y se negó a sacrificar a los ídolos. El emperador mandó que lo torturaran y lo llevaran a Roma para ser entregado a las fieras.</p>\n<p>Ignacio recibió la sentencia con alegría, pues consideraba un honor sufrir por Cristo. Los cristianos quisieron impedir la ejecución de su obispo, pero él les suplicó que no le cerraran el camino al martirio. Durante el viaje llevó al Señor en su alma, oró sin cesar y escribió siete cartas que conservamos como testimonio de la fe apostólica. De ahí el nombre de Teóforo, «portador de Dios».</p>\n<p>En Roma, durante una festividad pagana, lo condujeron ante la multitud y soltaron a los leones. Ignacio murió orando al Señor. Trajano esperaba que aquella muerte infundiera miedo e impidiera la difusión del cristianismo; en cambio, la entrega del mártir fortaleció a los fieles y movió a otros a abrazar la fe. Su cráneo se venera en la Santa Metrópolis de Veria, en Grecia.</p>"
+                },
+                {
+                    "id": "domingo-de-los-santos-padres",
+                    "name": "Domingo de los Santos Padres",
+                    "title": "DOMINGO ANTERIOR A LA NATIVIDAD DEL SEÑOR",
+                    "fechaLiturgica": "2026-12-20",
+                    "images": [
+                        "Img/12-20-padres-01.webp"
+                    ],
+                    "desc": "<p>El domingo inmediatamente anterior a la Natividad del Señor recordamos a los Santos Padres: los antepasados de Cristo, desde Abraham y David hasta José el Desposado, y a la Santísima Madre de Dios. El Evangelio de san Mateo comienza con la genealogía de Jesús (Mateo 1:1–17).</p>\n<p>Recordamos tanto a quienes estaban unidos a Cristo por la sangre como a quienes anunciaron su nacimiento en la carne. La Iglesia afirma así que el Hijo de Dios asumió plenamente nuestra humanidad. No es una figura imaginaria ni una idea abstracta: es el Dios de Abraham, de Isaac y de Jacob, que tomó carne y entró en una historia familiar.</p>\n<p>Es fácil mirar el presente como si nada debiéramos a quienes nos precedieron. Pero olvidar nuestras raíces nos deja sin parte de nuestra propia historia. Al recordar a los antepasados de Cristo, reconocemos su verdadera humanidad y contemplamos cómo Dios preparó nuestra salvación a lo largo de generaciones.</p>\n<p>El icono de la Raíz de Jesé reúne a los antepasados y a quienes anunciaron y prepararon la venida del Señor. Jesé, padre del rey David, aparece recostado en la base del árbol, debajo de la Theotokos y de su Hijo. La imagen se inspira en la profecía de Isaías: del tronco de Jesé brotará un vástago, y sobre él reposará el Espíritu del Señor (Isaías 11:1–2).</p>\n<p>La tradición reconoce en el vástago a la Madre de Dios y en su flor a Cristo. San Ambrosio de Milán relaciona la raíz con el pueblo judío, el vástago con María, descendiente de la casa de David, y la flor con el Señor. En las ramas que rodean a Cristo y a su Madre aparecen David, Zacarías, Gedeón, Moisés, Jeremías, Isaías, Ezequiel, Joel, Aarón, Jacob, Daniel y Salomón.</p>"
+                },
+                {
+                    "id": "san-juan-de-kronstadt",
+                    "name": "San Juan de Kronstadt",
+                    "title": "PRESBÍTERO Y TAUMATURGO",
+                    "images": [
+                        "Img/12-20-juan-01.webp",
+                        "Img/12-20-juan-02.webp",
+                        "Img/12-20-juan-03.webp",
+                        "Img/12-20-juan-04.webp",
+                        "Img/12-20-juan-05.webp",
+                        "Img/12-20-juan-06.webp",
+                        "Img/12-20-juan-07.webp",
+                        "Img/12-20-juan-08.webp",
+                        "Img/12-20-juan-09.webp",
+                        "Img/12-20-juan-10.webp",
+                        "Img/12-20-juan-11.webp",
+                        "Img/12-20-juan-12.webp",
+                        "Img/12-20-juan-13.webp",
+                        "Img/12-20-juan-14.webp"
+                    ],
+                    "desc": "<p>San Juan nació en 1829 en Sura, una aldea de la provincia rusa de Arcángel. Desde pequeño sirvió en el altar de la iglesia donde su padre era lector. Al principio le costaba estudiar, pero, después de pedirle ayuda a Dios con fervor, recobró el ánimo y pudo leer y aprender de memoria las Sagradas Escrituras con facilidad.</p>\n<p>Tras graduarse en 1855 de la Academia Eclesiástica de San Petersburgo, fue ordenado sacerdote y sirvió en la iglesia de San Andrés de Kronstadt. Allí se entregó al cuidado de los enfermos, al consuelo de los afligidos y al sustento de los pobres. A menudo regresaba a casa sin abrigo ni botas: ya se los había dado a alguien. Por esta generosidad lo llamaron «loco por Cristo». Su diócesis llegó a disponer que no le entregaran directamente su sueldo, porque lo repartía de inmediato.</p>\n<p>Predicaba con sencillez y sus palabras acercaron a muchos de nuevo a Cristo. También se le atribuyeron curaciones por sus oraciones. Llegaban miles de personas a Kronstadt buscando su ayuda, y él atendía a quienes venían, fueran extranjeros, judíos o musulmanes. Recogió los pensamientos de la oración en su diario espiritual, <em>Mi vida en Cristo</em>.</p>\n<p>Llamó a su pueblo al arrepentimiento y advirtió sobre las consecuencias de abandonar la fe; la publicación recuerda esas advertencias en relación con la Revolución rusa. Pese a su fama, siguió sirviendo con humildad. Fundó en Kronstadt una escuela, una iglesia, talleres donde los pobres pudieran trabajar y un orfanato. Falleció en 1908 y decenas de miles de personas acudieron a su funeral.</p>"
+                }
+            ],
+
             "12-28": [
                 {
                     name: "Los Santos Inocentes",
