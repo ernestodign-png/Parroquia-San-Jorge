@@ -1,4 +1,19 @@
 window.SANTORAL_DB = {
+    "12-21": [
+        {
+            "id": "san-temistocles-de-mira",
+            "name": "San Temístocles de Mira",
+            "title": "MÁRTIR Y PASTOR DE LICIA",
+            "images": [
+                "Img/12-21-temistocles-01.webp",
+                "Img/12-21-temistocles-02.webp",
+                "Img/12-21-temistocles-03.webp",
+                "Img/12-21-temistocles-04.webp",
+                "Img/12-21-temistocles-05.webp"
+            ],
+            "desc": "<p>Temístocles era un joven pastor que cuidaba ovejas cerca de Mira, en Licia, durante la persecución del emperador Decio. Cuando los soldados salieron en busca de san Dioscórides, lo encontraron en el campo y le preguntaron dónde se escondía el perseguido.</p>\n<p>Aunque conocía el escondite, Temístocles se negó a revelarlo. Se declaró cristiano y se ofreció a ir en su lugar, pues ambos servían a Cristo y eran miembros de su Cuerpo.</p>\n<p>Llevado ante el gobernador, se negó a renunciar a Cristo. Fue torturado y decapitado en el año 251.</p>\n<p>Los fieles sepultaron sus restos. Según la tradición, su bastón de pastor, plantado junto a la tumba, echó raíces y se convirtió en un almendro cuyos frutos aliviaron a muchos enfermos.</p>"
+        }
+    ],
             "12-20": [
                 {
                     "id": "san-ignacio-de-antioquia",
