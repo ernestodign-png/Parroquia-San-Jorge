@@ -1,4 +1,21 @@
 window.SANTORAL_DB = {
+    "12-22": [
+        {
+            "id": "santa-anastasia-de-sirmio",
+            "name": "Santa Anastasia de Sirmio",
+            "title": "GRAN MÁRTIR Y LIBERTADORA DE LOS ENCARCELADOS",
+            "images": [
+                "Img/12-22-anastasia-01.webp",
+                "Img/12-22-anastasia-02.webp",
+                "Img/12-22-anastasia-03.webp",
+                "Img/12-22-anastasia-04.webp",
+                "Img/12-22-anastasia-05.webp",
+                "Img/12-22-anastasia-06.webp",
+                "Img/12-22-anastasia-07.webp"
+            ],
+            "desc": "<p>Hoy conmemoramos a santa Anastasia de Sirmio, la gran mártir conocida por liberar a quienes padecían los efectos de los venenos. Sufrió por Cristo en el año 304, durante las persecuciones del emperador Diocleciano.</p>\n<p>Anastasia nació en Roma, hija de un rico padre pagano y de una madre cristiana. Su madre confió su educación al piadoso Crisógono, quien inculcó en ella el amor a Cristo desde su juventud.</p>\n<p>Obligada por su padre a casarse con un rico terrateniente pagano llamado Publio, Anastasia conservó su virginidad fingiendo estar enferma. Visitaba en secreto a los cristianos encarcelados, les llevaba alimento, los consolaba en su aflicción y curaba sus heridas.</p>\n<p>Por sus oraciones, muchos fueron sanados de los efectos de pociones, venenos y otras sustancias nocivas. Por ello recibió el sobrenombre de Liberadora de los Venenos.</p>\n<p>Al descubrirlo, su esposo la maltrató cruelmente y la mantuvo encerrada en su casa. Anastasia continuó escribiéndose con Crisógono, quien le anunció que sería liberada. Esto se cumplió cuando su esposo pereció ahogado en el mar durante una tormenta.</p>\n<p>La joven viuda repartió sus bienes entre los pobres y siguió consagrándose al cuidado de los cristianos encarcelados. Entabló amistad con la piadosa viuda Teodotia, quien más tarde recibió el martirio junto con sus tres hijos.</p>\n<p>Hallándose Diocleciano en Aquilea, ordenó decapitar a Crisógono, el antiguo maestro de Anastasia, y a tres hermanas cristianas: Ágape, Quionia e Irene. Anastasia recogió sus cuerpos y les dio honrosa sepultura.</p>\n<p>Anastasia fue arrestada mientras auxiliaba a los cristianos perseguidos en Sirmio, actual Sremska Mitrovica, en Serbia. Durante su juicio, un sacerdote pagano llamado Ulpiano intentó tocarla movido por la lujuria, y quedó repentinamente ciego.</p>\n<p>Condenada a morir de hambre, santa Anastasia sobrevivió treinta días, sostenida por la oración. Después los soldados la abandonaron en el mar en una embarcación agujereada para que se ahogara. Según la tradición, santa Teodotia se apareció y condujo la embarcación a salvo hasta la orilla.</p>\n<p>Finalmente, santa Anastasia entregó su alma a Dios al ser atada de pies y manos sobre el fuego. Se la representa sosteniendo lirios, símbolo de su castidad y pureza.</p>"
+        }
+    ],
     "12-21": [
         {
             "id": "san-temistocles-de-mira",
