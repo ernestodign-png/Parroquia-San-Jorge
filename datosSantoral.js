@@ -3,12 +3,22 @@ window.SANTORAL_DB = {
         {
             "id": "natividad-de-nuestro-senor-jesucristo",
             "name": "Natividad de Nuestro Señor Jesucristo",
-            "title": "APOLITIKION DE LA NATIVIDAD",
+            "title": "GRAN FIESTA DEL SEÑOR",
             "images": [
                 "Img/12-25-natividad-01.webp",
-                "Img/12-25-natividad-02.webp"
+                "Img/12-25-natividad-02.webp",
+                "Img/12-25-natividad-relato-01.webp",
+                "Img/12-25-natividad-relato-02.webp",
+                "Img/12-25-natividad-relato-03.webp",
+                "Img/12-25-natividad-relato-04.webp",
+                "Img/12-25-natividad-relato-05.webp",
+                "Img/12-25-natividad-relato-06.webp",
+                "Img/12-25-natividad-relato-07.webp",
+                "Img/12-25-natividad-relato-08.webp",
+                "Img/12-25-natividad-relato-09.webp",
+                "Img/12-25-natividad-relato-10.webp"
             ],
-            "desc": "<p>«Tu nacimiento, oh Cristo Dios nuestro, hizo resplandecer sobre el mundo la luz del conocimiento. Pues por él, los adoradores de los astros aprendieron de una estrella a adorarte a Ti, el Sol de Justicia, y a conocerte como el Oriente de lo alto. ¡Gloria a Ti, Señor!»</p>"
+            "desc": "<p>Hoy celebramos con alegría la Natividad de Nuestro Señor Jesucristo. La celebración de esta Gran Fiesta destaca el misterio de la Encarnación del Señor en la carne y conmemora la humildad y el amor divinos revelados en su nacimiento. Marca el comienzo de la obra redentora de Dios en el mundo, llevando la salvación a la humanidad.</p>\n<p>El incomprensible misterio del nacimiento de Cristo de la Santísima Theotokos tuvo lugar cuando Herodes el Grande reinaba en Judea. Había recibido su autoridad de los emperadores romanos y gobernaba tiránicamente al pueblo judío. La tribu de Judá, que había reinado desde antiguo, fue privada de sus derechos y despojada de todo poder y autoridad.</p>\n<p>Cuando los nueve meses desde la concepción de la Theotokos llegaban a su término, salió un decreto de César Augusto para realizar un censo. Por ello, José el Desposado fue con la Theotokos a Belén para inscribirse allí. Pero, debido a la multitud de personas congregadas en aquel lugar, no había sitio para ellos en la posada. Así, entraron en una pequeña cueva cerca de Belén.</p>\n<p>Refugiada en un establo entre los animales, allí dio a luz, envolvió al Niño en pañales y lo acostó en el pesebre, un comedero para los animales, simbolizando su humilde entrada en el mundo. La tradición sostiene que Cristo yacía entre dos animales, un buey y un asno, cumpliendo las palabras de los profetas: «Entre dos seres vivientes serás conocido» (Habacuc 3:2) y «El buey conoce a su dueño y el asno el pesebre de su amo» (Isaías 1:3).</p>\n<p>En las cercanías, unos pastores reciben la visita de un ángel que les anuncia el nacimiento del Mesías. Se apresuran hacia el establo para ver al Niño recién nacido y glorificarlo. Más tarde, los Magos o sabios de Oriente siguen una estrella que los conduce a Belén. Llevan consigo oro, incienso y mirra para honrar al Rey recién nacido.</p>\n<p>¡Cristo nace, glorificadlo!</p>\n<p><strong>Apolitiquio de la Natividad</strong></p>\n<p>«Tu nacimiento, oh Cristo Dios nuestro, hizo resplandecer sobre el mundo la luz del conocimiento. Pues por él, los adoradores de los astros aprendieron de una estrella a adorarte a Ti, el Sol de Justicia, y a conocerte como el Oriente de lo alto. ¡Gloria a Ti, Señor!»</p>"
         }
     ],
     "12-24": [
