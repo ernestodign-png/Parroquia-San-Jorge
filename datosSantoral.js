@@ -1,4 +1,30 @@
 window.SANTORAL_DB = {
+    "12-25": [
+        {
+            "id": "natividad-de-nuestro-senor-jesucristo",
+            "name": "Natividad de Nuestro Señor Jesucristo",
+            "title": "APOLITIKION DE LA NATIVIDAD",
+            "images": [
+                "Img/12-25-natividad-01.webp",
+                "Img/12-25-natividad-02.webp"
+            ],
+            "desc": "<p>«Tu nacimiento, oh Cristo Dios nuestro, hizo resplandecer sobre el mundo la luz del conocimiento. Pues por él, los adoradores de los astros aprendieron de una estrella a adorarte a Ti, el Sol de Justicia, y a conocerte como el Oriente de lo alto. ¡Gloria a Ti, Señor!»</p>"
+        }
+    ],
+    "12-24": [
+        {
+            "id": "santa-eugenia-de-roma",
+            "name": "Santa Eugenia de Roma",
+            "title": "VENERABLE MÁRTIR",
+            "images": [
+                "Img/12-24-eugenia-01.webp",
+                "Img/12-24-eugenia-02.webp",
+                "Img/12-24-eugenia-03.webp",
+                "Img/12-24-eugenia-04.webp"
+            ],
+            "desc": "<p>Hoy conmemoramos también a la santa mártir Eugenia de Roma.</p>\n<p>Santa Eugenia vivía en Alejandría, donde su padre, Felipe, ejercía como prefecto romano de Egipto. Conocida por su belleza y su buen carácter, muchos jóvenes ilustres solicitaron su mano en matrimonio; pero, decidida a conservar su virginidad, los rechazó a todos.</p>\n<p>Después de leer las epístolas de san Pablo, Eugenia anheló con toda su alma hacerse cristiana, pero lo mantuvo en secreto ante sus padres. En aquel tiempo, los cristianos habían sido desterrados de Alejandría por orden del emperador.</p>\n<p>Vestida con ropas de hombre, huyó a un monasterio masculino. Fue bautizada por el obispo, quien la bendijo para llevar una vida ascética en el monasterio, bajo la apariencia de un monje llamado Eugenio. Por sus esfuerzos ascéticos, santa Eugenia recibió el don de sanar a los enfermos.</p>\n<p>En cierta ocasión, una joven rica acudió al monje Eugenio en busca de ayuda. Creyendo que aquel monje era un hombre, ardió en una pasión impura. Al ver rechazadas sus insinuaciones, acusó falsamente al monje de haber intentado violarla.</p>\n<p>Por ello, santa Eugenia compareció ante el prefecto de Egipto, su propio padre, y se vio obligada a revelar su verdadera identidad. Sus padres se alegraron de haber encontrado a su hija perdida y recibieron el santo Bautismo.</p>\n<p>Por su conversión, Felipe fue denunciado por los paganos y destituido de su cargo de prefecto. Los cristianos de Alejandría lo eligieron como obispo, pero el nuevo prefecto de Egipto ordenó asesinarlo.</p>\n<p>Eugenia se trasladó a Roma, donde condujo a muchas jóvenes a Cristo y dio refugio a los cristianos perseguidos. Al recrudecerse las persecuciones bajo el emperador Galieno, Eugenia fue arrestada y arrastrada por los soldados a un templo pagano de Diana. Antes de que pudieran exigirle que ofreciera sacrificio, el templo y el ídolo se derrumbaron en su presencia.</p>\n<p>Por ello, santa Eugenia fue arrojada al río Tíber con una piedra atada al cuello, pero la piedra se desprendió y permaneció ilesa. Después fue arrojada a un pozo, donde sobrevivió diez días. También salió ilesa después de ser arrojada al fuego.</p>\n<p>Finalmente, santa Eugenia fue decapitada en la fiesta de la Natividad, hacia el año 260.</p>"
+        }
+    ],
     "12-22": [
         {
             "id": "santa-anastasia-de-sirmio",
