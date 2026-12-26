@@ -1,4 +1,17 @@
 window.SANTORAL_DB = {
+    "12-26": [
+        {
+            "id": "huida-a-egipto",
+            "name": "Huida a Egipto",
+            "title": "CONMEMORACIÓN DEL RELATO EVANGÉLICO",
+            "images": [
+                "Img/12-26-huida-egipto-01.webp",
+                "Img/12-26-huida-egipto-02.webp",
+                "Img/12-26-huida-egipto-03.webp"
+            ],
+            "desc": "<p>Hoy conmemoramos la Huida a Egipto. Este acontecimiento se relata en el Evangelio según san Mateo (2:13-23).</p>\n<p>Después del nacimiento de Cristo, los Magos llegaron a Jerusalén preguntando: «¿Dónde está el Rey de los judíos que ha nacido? Porque hemos visto su estrella en Oriente y hemos venido a adorarlo» (Mateo 2:2).</p>\n<p>Al oír esto, el rey Herodes se turbó, temiendo que aquel recién nacido, «Rey de los judíos», amenazara con arrebatarle el trono. Ocultando su deseo de matar al Niño, Herodes envió a los Magos a Belén y les dijo: «Vayan y averigüen cuidadosamente acerca del Niño; cuando lo encuentren, avísenme para que yo también vaya a adorarlo» (Mateo 2:8).</p>\n<p>Los Magos partieron entonces y siguieron la estrella que habían visto en Oriente. Al llegar al lugar del nacimiento del Salvador, se postraron y lo adoraron, ofreciéndole sus dones de oro, incienso y mirra. Advertidos divinamente en sueños de que no volvieran a Herodes, regresaron por otro camino (Mateo 2:12).</p>\n<p>Después de la partida de los Magos, un ángel se apareció en sueños a san José el Desposado y le dijo: «Levántate, toma al Niño y a su Madre, huye a Egipto y permanece allí hasta que yo te avise, porque Herodes buscará al Niño para matarlo» (Mateo 2:13).</p>\n<p>José partió de noche hacia Egipto con el Niño y su Madre, y permanecieron allí hasta la muerte de Herodes. A la izquierda del icono aparece José llevando a Cristo sobre sus hombros. El Niño extiende los brazos hacia su Madre, que viaja sobre un asno. El joven que guía al asno es identificado tradicionalmente como Santiago, hijo de san José y hermano del Señor.</p>\n<p>En consonancia con la profecía de Isaías, el icono de la Huida a Egipto suele representar ídolos que caen de las murallas de una ciudad fortificada, como se observa en la tercera imagen: «He aquí que el Señor cabalga sobre una nube ligera y entrará en Egipto; los ídolos de Egipto temblarán ante su presencia y desfallecerá el corazón de los egipcios» (Isaías 19:1).</p>"
+        }
+    ],
     "12-25": [
         {
             "id": "natividad-de-nuestro-senor-jesucristo",
