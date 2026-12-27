@@ -1,4 +1,22 @@
 window.SANTORAL_DB = {
+    "12-27": [
+        {
+            "id": "san-jose-el-desposado",
+            "name": "San José el Desposado",
+            "title": "PRIMER DOMINGO DESPUÉS DE LA NATIVIDAD",
+            "fechaLiturgica": "2026-12-27",
+            "images": [
+                "Img/12-27-san-jose-01.webp",
+                "Img/12-27-san-jose-02.webp",
+                "Img/12-27-san-jose-03.webp",
+                "Img/12-27-san-jose-04.webp",
+                "Img/12-27-san-jose-05.webp",
+                "Img/12-27-san-jose-06.webp",
+                "Img/12-27-san-jose-07.webp"
+            ],
+            "desc": "<p>En el primer domingo después de la Natividad de Cristo, conmemoramos a san José el Desposado. Fue el padre adoptivo de Jesucristo, según el Nuevo Testamento (Mateo 1:16; Lucas 3:23).</p>\n<p>San José pertenecía al linaje del rey David. El Evangelio lo describe como un «hombre justo» (Mateo 1:19). Era carpintero y vivía en Nazaret. De su matrimonio anterior había tenido varios hijos, entre ellos Santiago, Justo, Judas y Simón, además de varias hijas, todos ellos hermanastros del Señor (Marcos 6:3; Mateo 13:55).</p>\n<p>Después de enviudar, san José llevó una vida de estricta piedad. Fue desposado con la Theotokos para ser su custodio cuando ella concibió a Jesucristo, y estuvo presente cuando los Magos acudieron a adorar al Rey recién nacido. Tentado por el diablo a dudar del nacimiento virginal, san José reprendió al maligno y aceptó de todo corazón este gran misterio de la economía divina.</p>\n<p>Después de la partida de los Magos, un ángel del Señor se apareció a José en sueños y le ordenó huir a Egipto con la Madre de Dios y el Niño Cristo. Obedeciendo el mandato del ángel, san José salvó al Señor y a su Madre de la ira del rey Herodes, quien poco después ordenó la matanza de todos los niños varones de Belén de dos años de edad o menos.</p>\n<p>La última vez que san José es mencionado en los Evangelios es cuando Cristo tenía doce años. Al regresar de una peregrinación a Jerusalén con motivo de la Pascua, la Madre de Dios y José perdieron de vista a Cristo entre la multitud. Volvieron a Jerusalén y encontraron al Niño en el Templo, conversando con los doctores de la Ley, quienes se admiraban de su sabiduría (Lucas 2:41-52).</p>\n<p>Como san José no es mencionado en las bodas de Caná ni en la crucifixión del Señor, es probable que haya fallecido antes de que Jesús iniciara su ministerio público. Según la tradición recogida en el santoral de nuestra Arquidiócesis, san José descansó en el Señor a la edad de 110 años.</p>"
+        }
+    ],
     "12-26": [
         {
             "id": "huida-a-egipto",
