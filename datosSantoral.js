@@ -28,6 +28,30 @@ window.SANTORAL_DB = {
                 "Img/12-27-rey-david-04.webp"
             ],
             "desc": "<p>El primer domingo después de la Natividad conmemoramos también al Santo Profeta y Rey David. Fue el segundo rey de Israel, alrededor del año 1000 a. C., y uno de los antepasados de Cristo.</p>\n<p>David era hijo de Jesé y apacentaba el rebaño de su padre. Distinguido por su profunda fe, cumplía con celo la voluntad de Dios y era «un hombre según el corazón de Dios» (Hechos 13:22).</p>\n<p>Durante una batalla contra los filisteos, el valiente David venció al gigante Goliat en combate singular, tras derribarlo con una piedra. Esta victoria decidió el desenlace de la guerra a favor de los israelitas, y David fue honrado por el pueblo.</p>\n<p>Soportando las malas intenciones y las persecuciones del rey Saúl, que lo veía como rival, David manifestó su magnanimidad al renunciar dos veces a la oportunidad de darle muerte. Con su destreza en el arpa, capaz de unir el cielo y la tierra, David llegó incluso a tocar ante Saúl para consolar su alma cuando era atormentada por un espíritu maligno.</p>\n<p>Después de la muerte de Saúl y sus hijos, David se convirtió en rey de Israel. Estableció una nueva capital, Jerusalén («la Ciudad de la Paz»), y trasladó allí el Arca de la Alianza. Su gran deseo de construir un Templo para albergar el Arca no se realizó, pero le fue anunciado que su hijo Salomón lo llevaría a cabo.</p>\n<p>El gran Profeta hizo mucho por la gloria de Dios: dirigió los oficios divinos en el tabernáculo, estableció el orden de los servidores del culto, organizó un coro con numerosos cantores y, por inspiración del Espíritu de Dios, compuso muchos himnos para los oficios divinos.</p>\n<p>No obstante, la vida de David se vio ensombrecida por graves caídas: tomó para sí a la esposa de Urías, uno de los soldados distinguidos de su ejército, y luego envió a Urías a morir en combate. A pesar de tan graves faltas, el rey David fue un ejemplo de profundo arrepentimiento, sobrellevando con humildad y fe las aflicciones que recibió a causa de sus pecados.</p>\n<p>El Libro de los Salmos del rey David es un tesoro inagotable de oraciones, súplicas, peticiones y acciones de gracias a Dios, y ofrece consuelo sanador a las almas que sufren, a quienes viven en la pobreza, a los dominados por las pasiones y a los abatidos.</p>"
+        },
+        {
+            "id": "san-esteban-protomartir",
+            "name": "San Esteban",
+            "title": "SANTO PROTOMÁRTIR Y ARCHIDIÁCONO",
+            "images": [
+                "Img/12-27-san-esteban-01.webp",
+                "Img/12-27-san-esteban-02.webp",
+                "Img/12-27-san-esteban-03.webp",
+                "Img/12-27-san-esteban-04.webp",
+                "Img/12-27-san-esteban-05.webp",
+                "Img/12-27-san-esteban-06.webp",
+                "Img/12-27-san-esteban-07.webp",
+                "Img/12-27-san-esteban-08.webp",
+                "Img/12-27-san-esteban-09.webp",
+                "Img/12-27-san-esteban-10.webp",
+                "Img/12-27-san-esteban-11.webp",
+                "Img/12-27-san-esteban-12.webp",
+                "Img/12-27-san-esteban-13.webp",
+                "Img/12-27-san-esteban-14.webp",
+                "Img/12-27-san-esteban-15.webp",
+                "Img/12-27-san-esteban-16.webp"
+            ],
+            "desc": "<p>Hoy conmemoramos a san Esteban, santo protomártir y archidiácono. Por haber sido el primero en derramar su sangre por el Evangelio, es considerado el primer mártir en la historia de la Iglesia.</p>\n<p>Cuando los fieles de lengua griega señalaron que sus viudas eran desatendidas en el servicio cotidiano de los discípulos, los doce Apóstoles, para poder dedicarse a la predicación de la Palabra de Dios, designaron a siete diáconos para atender las necesidades de los pobres en Jerusalén:</p>\n<p>«Eligieron a Esteban, hombre lleno de fe y del Espíritu Santo, a Felipe, Prócoro, Nicanor, Timón, Pármenas y Nicolás» (Hechos 6:5). Como el mayor de los siete diáconos, san Esteban es conocido como archidiácono.</p>\n<p>Lleno del Espíritu Santo, condujo a muchos a la fe en Cristo. También disputó con los doctores de la Ley y refutó sus argumentos, pues estos no podían resistir la sabiduría y el Espíritu con que hablaba (Hechos 6:10).</p>\n<p>Enfurecidos, sus adversarios lo acusaron de blasfemar contra Dios y contra Moisés. Llevado ante los sumos sacerdotes para responder por estas acusaciones, san Esteban pronunció un ferviente discurso en el que recordó la historia del pueblo de Israel y reprochó a sus acusadores la muerte del Mesías prometido (Hechos 7).</p>\n<p>Durante su discurso, san Esteban vio repentinamente los cielos abiertos y a Cristo de pie a la derecha de Dios. Sus acusadores se taparon los oídos y lo arrastraron fuera de la ciudad. Mientras apedreaban al protomártir hasta darle muerte, él oraba por ellos: «Señor, no les tengas en cuenta este pecado» (Hechos 7:60).</p>\n<p>Según la tradición, el cuerpo de san Esteban, abandonado para que fuera devorado por las fieras, fue sepultado en secreto por el maestro de la Ley Gamaliel y su hijo Abibón, quienes habían sido bautizados por los Apóstoles.</p>\n<p>Entre quienes aprobaron la muerte de san Esteban se encontraba el fariseo Saulo, quien más tarde se convirtió en el glorioso apóstol Pablo. Por esta razón, a menudo se le representa contemplando el martirio del santo.</p>\n<p>Se considera que la iglesia ortodoxa griega de San Esteban, situada fuera de las murallas de Jerusalén, se encuentra en el lugar de su martirio. Su venerable cráneo se conserva en el monasterio de Vatopedi, en el Monte Athos, y su brazo derecho en la Laura de la Santísima Trinidad y San Sergio, en Rusia.</p>"
         }
     ],
     "12-26": [
