@@ -192,16 +192,16 @@ window.SANTORAL_DB = {
 
             "12-28": [
                 {
-                    name: "Los Santos Inocentes",
-                    title: "Mártires",
-                    img: "Img/santo_dia_3.webp", 
-                    desc: "Los niños asesinados por orden del rey Herodes en Belén..."
-                },
-                {
-                    name: "Santa Domna",
-                    title: "Mártir",
-                    img: "Img/santo_dia_1.webp",
-                    desc: `Sufrió durante la persecución de los 20.000 Mártires de Nicomedia...`
+                    "id": "santa-domna",
+                    "name": "Santa Domna",
+                    "title": "MÁRTIR DE NICOMEDIA",
+                    "img": "Img/santa-domna-2025-01.webp",
+                    "images": [
+                        "Img/santa-domna-2025-01.webp",
+                        "Img/santa-domna-2025-02.webp",
+                        "Img/santa-domna-2025-03.webp"
+                    ],
+                    "desc": "<p>Hoy conmemoramos también a la santa mártir Domna. Sufrió durante la persecución de los veinte mil mártires de Nicomedia, bajo el reinado del emperador Maximiano.</p>\n<p>Santa Domna era sacerdotisa de un templo pagano llamado Dodecateón, cuyo nombre aludía a los doce ídolos de los dioses que albergaba. Después de leer las epístolas de san Pablo, su alma fue iluminada por la verdadera fe. Recibió el bautismo del santo obispo Antimo junto con su fiel servidor, el eunuco Indes.</p>\n<p>Domna consagró entonces su vida al servicio de los pobres. Distribuyó sus riquezas y, con la ayuda de Indes, repartía en secreto alimentos de la cocina imperial. Cuando el jefe de los eunucos, encargado de las provisiones de la casa imperial, descubrió lo sucedido, hizo encerrar a Domna e Indes en una celda sin alimento. Sin embargo, los santos fueron alimentados por un ángel.</p>\n<p>Para no tener que seguir viviendo entre los paganos, los santos fingieron haber perdido la razón. Fueron apartados de la corte y Domna se refugió en la tranquilidad de un monasterio de monjas.</p>\n<p>Al regresar Maximiano de una victoria militar contra los etíopes, buscó a la sacerdotisa Domna para que preparara los sacrificios de agradecimiento a los ídolos.</p>\n<p>La abadesa ayudó a santa Domna a ocultar su identidad y a abandonar el monasterio. Al no encontrarla, Maximiano hizo destruir los monasterios cristianos de la región.</p>\n<p>Durante el martirio de los cristianos de Nicomedia, santa Domna se ocultó en una cueva. Al volver a la ciudad, lloró ante las ruinas de la iglesia, lamentando no haber sido hallada digna de morir junto con los demás mártires.</p>\n<p>En la orilla del mar presenció cómo unos pescadores recuperaban los cuerpos de los santos mártires Indes, Gorgonio y Pedro. Lloró especialmente por su amigo espiritual Indes. Después de dar sepultura a los mártires, regresaba cada día para ofrecer incienso ante sus tumbas.</p>\n<p>Cuando el emperador fue informado de aquella persona desconocida que ofrecía incienso ante las sepulturas de los cristianos martirizados, ordenó su muerte. Así recibió santa Domna la corona eterna del martirio, en el año 304.</p>"
                 },
                 {
                     "name": "San Simón el Miroblita",
@@ -225,6 +225,26 @@ window.SANTORAL_DB = {
                     "desc": "<p>Hoy conmemoramos también a san Simón el Miroblita. Fue un monje del Monte Athos del siglo XIII y fundador del monasterio de Simonopetra.</p>\n<p>El padre espiritual de san Simón era un hombre severo que a menudo lo insultaba y golpeaba. A pesar de ello, Simón permaneció completamente obediente, sin guardar rencor hacia su padre espiritual, a quien veneraba con amor.</p>\n<p>La fama del piadoso Simón pronto se extendió por toda la Santa Montaña. Era amado por todos los ancianos espirituales, quienes lo consideraban uno de ellos por su humildad, obediencia, dominio de sí mismo, sabiduría y discernimiento.</p>\n<p>Su propio padre espiritual llegó incluso a suavizar su carácter y comenzó a buscar el consejo de su hijo espiritual, viéndolo ya como a un igual. Sin embargo, Simón se sentía inquieto por el honor y la estima que ahora recibía.</p>\n<p>Para evitar el pecado de la soberbia, pidió permiso a su anciano espiritual para retirarse en busca de soledad. El anciano le dio su bendición, lamentando quedar privado de su compañero de lucha espiritual y discípulo.</p>\n<p>En el desierto, Simón habitó en una cueva, donde afrontó numerosas tentaciones mientras avanzaba en la vida espiritual. Una noche, un demonio se transformó en un dragón feroz y comenzó a golpearlo, pero Simón reprendió al demonio en nombre de Dios y de la Theotokos.</p>\n<p>Buscando un nuevo lugar donde habitar, una noche Simón contempló desde su cueva una estrella que brillaba con tanto esplendor como la estrella de Belén sobre una alta roca. En la víspera de la Natividad del Señor, Simón oyó una voz procedente de la estrella: «Aquí, oh Simón, debes poner los cimientos de tu cenobio para la salvación de las almas».</p>\n<p>Unos días después, tres hermanos acaudalados llegaron al Monte Athos para visitar a Simón, pues su fama se había extendido por toda Macedonia y Tesalia. Los hermanos le suplicaron que les permitiera vivir bajo su obediencia, y Simón aceptó, creyendo que Dios los había enviado para ayudarlo a construir su monasterio.</p>\n<p>Con los recursos de sus nuevos discípulos, Simón fundó el monasterio al que dio el nombre de «Nueva Belén», sobre la roca donde había contemplado la estrella. Hoy se lo conoce como «Simonopetra», que significa «Roca de Simón», y está dedicado a la Natividad de Cristo.</p>\n<p>San Simón vivió en el monasterio hasta su pacífica dormición en el año 1287, tras la cual sus santas reliquias comenzaron a exudar mirra fragante.</p>"
                 }
             ], // <--- IMPORTANTE: Esa coma es vital para seguir agregando
+
+            "12-29": [
+                {
+                    "id": "los-santos-inocentes",
+                    "name": "Los Santos Inocentes",
+                    "title": "SANTOS MÁRTIRES DE BELÉN",
+                    "img": "Img/santos-inocentes-2025-01.webp",
+                    "images": [
+                        "Img/santos-inocentes-2025-01.webp",
+                        "Img/santos-inocentes-2025-02.webp",
+                        "Img/santos-inocentes-2025-03.webp",
+                        "Img/santos-inocentes-2025-04.webp",
+                        "Img/santos-inocentes-2025-05.webp",
+                        "Img/santos-inocentes-2025-06.webp",
+                        "Img/santos-inocentes-2025-07.webp",
+                        "Img/santos-inocentes-2025-08.webp"
+                    ],
+                    "desc": "<p>Hoy conmemoramos a los Santos Inocentes de Belén, venerados en la tradición de la Iglesia como los catorce mil niños mártires por orden del rey Herodes.</p>\n<p>Los magos llegaron a Jerusalén buscando al recién nacido Rey de los judíos (Mateo 2, 1-8).</p>\n<p>Guiados por la estrella de Oriente, los magos llegaron al lugar del nacimiento del Salvador. Postrándose ante Él, lo adoraron y le ofrecieron sus dones: oro, incienso y mirra.</p>\n<p>Dios les advirtió en sueños que no regresaran junto a Herodes, por lo que volvieron a su tierra por otro camino (Mateo 2, 12).</p>\n<p>El Evangelio de san Mateo relata la matanza de los niños inocentes de Belén y sus alrededores, ordenada por Herodes (Mateo 2, 16-18).</p>\n<p>Un ángel del Señor se apareció en sueños a san José el Desposado, quien partió hacia Egipto con el divino Niño y la Theotokos.</p>\n<p>También san Juan el Bautista, el Precursor del Señor, halló protección en su madre santa Isabel. Junto a su hijo, ella se refugió en una región rocosa y desierta.</p>\n<p>Según la tradición, santa Isabel suplicó: «¡Oh montaña de Dios, recibe a una madre con su hijo!». La roca se abrió y ambos encontraron refugio.</p>\n<p>Los Santos Inocentes recibieron el bautismo de sangre y la corona del martirio. La tradición recuerda también la muerte de Herodes después de una grave enfermedad.</p>\n<p>Bajo la basílica de la Natividad de Cristo, en Belén, se encuentra la gruta de los Santos Inocentes, venerada por los fieles como lugar donde se conservan restos de los niños mártires. Allí se veneran también restos de los cristianos que sufrieron el martirio durante la invasión persa del año 614.</p>"
+                }
+            ],
 
             // --- REGISTRO DEL DÍA (30 de Diciembre) ---
             "12-30": [
