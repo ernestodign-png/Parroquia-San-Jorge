@@ -204,10 +204,25 @@ window.SANTORAL_DB = {
                     desc: `Sufrió durante la persecución de los 20.000 Mártires de Nicomedia...`
                 },
                 {
-                    name: "San Simón el Miroblita",
-                    title: "Venerable",
-                    img: "Img/santo_dia_2.webp", 
-                    desc: "Monje del Monte Athos del siglo XIII y fundador de Simonopetra..."
+                    "name": "San Simón el Miroblita",
+                    "title": "VENERABLE Y FUNDADOR DEL MONASTERIO DE SIMONOPETRA",
+                    "img": "Img/san-simon-miroblita-2026-01.webp",
+                    "images": [
+                        "Img/san-simon-miroblita-2026-01.webp",
+                        "Img/san-simon-miroblita-2026-02.webp",
+                        "Img/san-simon-miroblita-2026-03.webp",
+                        "Img/san-simon-miroblita-2026-04.webp",
+                        "Img/san-simon-miroblita-2026-05.webp",
+                        "Img/san-simon-miroblita-2026-06.webp",
+                        "Img/san-simon-miroblita-2026-07.webp",
+                        "Img/san-simon-miroblita-2026-08.webp",
+                        "Img/san-simon-miroblita-2026-09.webp",
+                        "Img/san-simon-miroblita-2026-10.webp",
+                        "Img/san-simon-miroblita-2026-11.webp",
+                        "Img/san-simon-miroblita-2026-12.webp",
+                        "Img/san-simon-miroblita-2026-13.webp"
+                    ],
+                    "desc": "<p>Hoy conmemoramos también a san Simón el Miroblita. Fue un monje del Monte Athos del siglo XIII y fundador del monasterio de Simonopetra.</p>\n<p>El padre espiritual de san Simón era un hombre severo que a menudo lo insultaba y golpeaba. A pesar de ello, Simón permaneció completamente obediente, sin guardar rencor hacia su padre espiritual, a quien veneraba con amor.</p>\n<p>La fama del piadoso Simón pronto se extendió por toda la Santa Montaña. Era amado por todos los ancianos espirituales, quienes lo consideraban uno de ellos por su humildad, obediencia, dominio de sí mismo, sabiduría y discernimiento.</p>\n<p>Su propio padre espiritual llegó incluso a suavizar su carácter y comenzó a buscar el consejo de su hijo espiritual, viéndolo ya como a un igual. Sin embargo, Simón se sentía inquieto por el honor y la estima que ahora recibía.</p>\n<p>Para evitar el pecado de la soberbia, pidió permiso a su anciano espiritual para retirarse en busca de soledad. El anciano le dio su bendición, lamentando quedar privado de su compañero de lucha espiritual y discípulo.</p>\n<p>En el desierto, Simón habitó en una cueva, donde afrontó numerosas tentaciones mientras avanzaba en la vida espiritual. Una noche, un demonio se transformó en un dragón feroz y comenzó a golpearlo, pero Simón reprendió al demonio en nombre de Dios y de la Theotokos.</p>\n<p>Buscando un nuevo lugar donde habitar, una noche Simón contempló desde su cueva una estrella que brillaba con tanto esplendor como la estrella de Belén sobre una alta roca. En la víspera de la Natividad del Señor, Simón oyó una voz procedente de la estrella: «Aquí, oh Simón, debes poner los cimientos de tu cenobio para la salvación de las almas».</p>\n<p>Unos días después, tres hermanos acaudalados llegaron al Monte Athos para visitar a Simón, pues su fama se había extendido por toda Macedonia y Tesalia. Los hermanos le suplicaron que les permitiera vivir bajo su obediencia, y Simón aceptó, creyendo que Dios los había enviado para ayudarlo a construir su monasterio.</p>\n<p>Con los recursos de sus nuevos discípulos, Simón fundó el monasterio al que dio el nombre de «Nueva Belén», sobre la roca donde había contemplado la estrella. Hoy se lo conoce como «Simonopetra», que significa «Roca de Simón», y está dedicado a la Natividad de Cristo.</p>\n<p>San Simón vivió en el monasterio hasta su pacífica dormición en el año 1287, tras la cual sus santas reliquias comenzaron a exudar mirra fragante.</p>"
                 }
             ], // <--- IMPORTANTE: Esa coma es vital para seguir agregando
 
