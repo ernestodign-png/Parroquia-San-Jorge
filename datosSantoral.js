@@ -267,7 +267,8 @@ window.SANTORAL_DB = {
                 {
                     name: "La Circuncisión del Señor",
                     title: "Fiesta del Señor",
-                    img: "Img/Circuncisión.webp", 
+                    img: "Img/01-01-circuncision-01.webp",
+                    images: ["Img/01-01-circuncision-01.webp", "Img/01-01-circuncision-02.webp", "Img/01-01-circuncision-03.webp"], 
                     desc: `Hoy, en el octavo día después de la Natividad, conmemoramos la Circuncisión del Señor según la carne. Al someterse a la Ley de la Circuncisión, nuestro Señor manifiesta que Él es el cumplimiento y la plenitud de la Antigua Alianza.
 
 Ocho días después de su nacimiento, el Señor quiso ser llevado por su Santísima Madre y su prometido José para ser circuncidado. Habiendo cumplido este decreto de la Ley de Moisés, el Señor recibió entonces su dulcísimo nombre de Jesús.
@@ -287,7 +288,8 @@ Asimismo, en la base de este icono de la circuncisión de Cristo se observa un i
                 {
                     name: "San Basilio el Grande",
                     title: "Jerarca y Doctor de la Iglesia",
-                    img: "Img/Basilio.webp",
+                    img: "Img/01-01-basilio-01.webp",
+                    images: ["Img/01-01-basilio-01.webp", "Img/01-01-basilio-02.webp", "Img/01-01-basilio-03.webp", "Img/01-01-basilio-04.webp", "Img/01-01-basilio-05.webp", "Img/01-01-basilio-06.webp", "Img/01-01-basilio-07.webp", "Img/01-01-basilio-08.webp", "Img/01-01-basilio-09.webp", "Img/01-01-basilio-10.webp", "Img/01-01-basilio-11.webp", "Img/01-01-basilio-12.webp", "Img/01-01-basilio-13.webp"],
                     desc: `Hoy conmemoramos también a San Basilio el Grande, Arzobispo de Cesarea. Él es uno de los Tres Santos Jerarcas de la Iglesia, junto a San Gregorio el Teólogo y San Juan Crisóstomo.
 
 San Basilio nació en el año 330 en Cesarea de Capadocia. Provino de una familia de santos, incluyendo a su padre San Basilio, su madre Santa Emilia, sus hermanas Santa Macrina la Joven y Santa Teosebia, y sus hermanos San Gregorio de Nisa, San Pedro de Sebaste y San Naucracio.
